@@ -31,24 +31,26 @@
             menuTitle = new Label();
             button1 = new Button();
             button2 = new Button();
+            label1 = new Label();
             SuspendLayout();
             // 
             // menuTitle
             // 
             menuTitle.AutoSize = true;
             menuTitle.Font = new Font("Cooper Black", 34.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            menuTitle.Location = new Point(86, 96);
+            menuTitle.Location = new Point(75, 72);
             menuTitle.Name = "menuTitle";
-            menuTitle.Size = new Size(630, 66);
+            menuTitle.Size = new Size(511, 54);
             menuTitle.TabIndex = 0;
             menuTitle.Text = "\"Estudyante Ka Ba?\"";
             menuTitle.Click += label1_Click;
             // 
             // button1
             // 
-            button1.Location = new Point(86, 255);
+            button1.Location = new Point(75, 191);
+            button1.Margin = new Padding(3, 2, 3, 2);
             button1.Name = "button1";
-            button1.Size = new Size(162, 50);
+            button1.Size = new Size(142, 38);
             button1.TabIndex = 1;
             button1.Text = "Enroll";
             button1.UseVisualStyleBackColor = true;
@@ -56,21 +58,34 @@
             // 
             // button2
             // 
-            button2.Location = new Point(86, 307);
+            button2.Location = new Point(75, 230);
+            button2.Margin = new Padding(3, 2, 3, 2);
             button2.Name = "button2";
-            button2.Size = new Size(162, 50);
+            button2.Size = new Size(142, 38);
             button2.TabIndex = 2;
             button2.Text = "Exit";
             button2.UseVisualStyleBackColor = true;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(590, 24);
+            label1.Name = "label1";
+            label1.Size = new Size(84, 15);
+            label1.TabIndex = 3;
+            label1.Text = "nandito nakoo";
+            label1.Click += label1_Click_1;
+            // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(700, 338);
+            Controls.Add(label1);
             Controls.Add(button2);
             Controls.Add(button1);
             Controls.Add(menuTitle);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
@@ -82,5 +97,6 @@
         private Label menuTitle;
         private Button button1;
         private Button button2;
+        private Label label1;
     }
 }
