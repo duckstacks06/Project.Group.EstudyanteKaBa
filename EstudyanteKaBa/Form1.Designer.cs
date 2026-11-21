@@ -32,6 +32,7 @@
             button1 = new Button();
             button2 = new Button();
             label1 = new Label();
+            label2 = new Label();
             SuspendLayout();
             // 
             // menuTitle
@@ -76,11 +77,21 @@
             label1.Text = "nandito nakoo";
             label1.Click += label1_Click_1;
             // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(20, 303);
+            label2.Name = "label2";
+            label2.Size = new Size(75, 15);
+            label2.TabIndex = 4;
+            label2.Text = "Esmeringhey";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(700, 338);
+            Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(button2);
             Controls.Add(button1);
@@ -98,5 +109,6 @@
         private Button button1;
         private Button button2;
         private Label label1;
+        private Label label2;
     }
 }
