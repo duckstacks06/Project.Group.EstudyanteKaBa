@@ -10,7 +10,7 @@ using System.Windows.Forms;
 
 namespace EstudyanteKaBa.Forms
 {
-    public partial class endingForm : Form
+    public partial class endingForm : UserControl
     {
         public endingForm()
         {
