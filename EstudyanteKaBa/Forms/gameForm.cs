@@ -8,9 +8,9 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace EstudyanteKaBa.Forms
+namespace EstudyanteKaBa
 {
-    public partial class gameForm : Form
+    public partial class gameForm : UserControl
     {
         public gameForm()
         {
