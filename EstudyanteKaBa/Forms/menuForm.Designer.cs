@@ -28,13 +28,30 @@
         /// </summary>
         private void InitializeComponent()
         {
+            menuEnroll = new Button();
             SuspendLayout();
+            // 
+            // menuEnroll
+            // 
+            menuEnroll.AccessibleRole = AccessibleRole.None;
+            menuEnroll.Cursor = Cursors.Hand;
+            menuEnroll.FlatStyle = FlatStyle.Popup;
+            menuEnroll.ForeColor = SystemColors.ActiveCaptionText;
+            menuEnroll.Location = new Point(431, 324);
+            menuEnroll.Name = "menuEnroll";
+            menuEnroll.RightToLeft = RightToLeft.No;
+            menuEnroll.Size = new Size(46, 58);
+            menuEnroll.TabIndex = 0;
+            menuEnroll.Text = "^";
+            menuEnroll.UseVisualStyleBackColor = true;
+            menuEnroll.Click += menuEnroll_Click;
             // 
             // menuForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ControlDark;
+            Controls.Add(menuEnroll);
             Name = "menuForm";
             Size = new Size(960, 540);
             Load += menuForm_Load;
@@ -42,5 +59,7 @@
         }
 
         #endregion
+
+        private Button menuEnroll;
     }
 }

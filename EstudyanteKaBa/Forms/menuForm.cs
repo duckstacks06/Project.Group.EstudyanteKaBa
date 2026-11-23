@@ -24,5 +24,10 @@ namespace EstudyanteKaBa.Forms
         {
 
         }
+
+        private void menuEnroll_Click(object sender, EventArgs e)
+        {
+            _mainForm.ShowScreen(new gameForm(_mainForm));
+        }
     }
 }
