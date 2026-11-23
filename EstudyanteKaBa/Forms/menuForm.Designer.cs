@@ -37,6 +37,7 @@
             BackColor = SystemColors.ControlDark;
             Name = "menuForm";
             Size = new Size(960, 540);
+            Load += menuForm_Load;
             ResumeLayout(false);
         }
 

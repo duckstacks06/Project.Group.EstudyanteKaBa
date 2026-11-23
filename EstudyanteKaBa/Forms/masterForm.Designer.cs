@@ -39,6 +39,7 @@
             Name = "masterForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "masterForm";
+            Load += masterForm_Load;
             ResumeLayout(false);
         }
 

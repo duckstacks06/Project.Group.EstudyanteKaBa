@@ -7,14 +7,22 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.DataFormats;
 
 namespace EstudyanteKaBa.Forms
 {
     public partial class menuForm : UserControl
     {
-        public menuForm()
+        private masterForm _mainForm;
+        public menuForm(masterForm mainForm)
         {
             InitializeComponent();
+            _mainForm = mainForm;
+        }
+
+        private void menuForm_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
