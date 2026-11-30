@@ -27,6 +27,7 @@ namespace EstudyanteKaBa
 
         private void gameOver_Click(object sender, EventArgs e)
         {
+            // opens the ending form
             _mainForm.ShowScreen(new endingForm(_mainForm));
         }
     }
