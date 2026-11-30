@@ -28,10 +28,40 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            gameOver = new Button();
+            SuspendLayout();
+            // 
+            // gameOver
+            // 
+            gameOver.AccessibleRole = AccessibleRole.None;
+            gameOver.AutoSize = true;
+            gameOver.Cursor = Cursors.Hand;
+            gameOver.FlatStyle = FlatStyle.Popup;
+            gameOver.ForeColor = SystemColors.ActiveCaptionText;
+            gameOver.Location = new Point(454, 325);
+            gameOver.Name = "gameOver";
+            gameOver.RightToLeft = RightToLeft.No;
+            gameOver.Size = new Size(46, 58);
+            gameOver.TabIndex = 1;
+            gameOver.Text = "^";
+            gameOver.UseVisualStyleBackColor = true;
+            gameOver.Click += gameOver_Click;
+            // 
+            // gameForm
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.ControlDarkDark;
+            Controls.Add(gameOver);
+            Name = "gameForm";
+            Size = new Size(960, 540);
+            Load += gameForm_Load;
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        public Button gameOver;
     }
 }

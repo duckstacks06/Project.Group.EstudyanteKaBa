@@ -7,14 +7,23 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.DataFormats;
 
 namespace EstudyanteKaBa.Forms
 {
     public partial class endingForm : UserControl
     {
-        public endingForm()
+        private masterForm _mainForm;
+
+        public endingForm(masterForm mainForm)
         {
             InitializeComponent();
+            _mainForm = mainForm;
+        }
+
+        private void endingForm_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

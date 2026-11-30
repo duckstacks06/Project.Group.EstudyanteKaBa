@@ -1,4 +1,5 @@
-﻿using System;
+﻿using EstudyanteKaBa.Forms;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,9 +13,22 @@ namespace EstudyanteKaBa
 {
     public partial class gameForm : UserControl
     {
-        public gameForm()
+        private masterForm _mainForm;
+        public gameForm(masterForm mainForm)
         {
             InitializeComponent();
+            _mainForm = mainForm;
+        }
+
+        private void gameForm_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void gameOver_Click(object sender, EventArgs e)
+        {
+            // opens the ending form
+            _mainForm.ShowScreen(new endingForm(_mainForm));
         }
     }
 }
