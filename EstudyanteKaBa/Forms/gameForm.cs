@@ -19,5 +19,15 @@ namespace EstudyanteKaBa
             InitializeComponent();
             _mainForm = mainForm;
         }
+
+        private void gameForm_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void gameOver_Click(object sender, EventArgs e)
+        {
+            _mainForm.ShowScreen(new endingForm(_mainForm));
+        }
     }
 }
