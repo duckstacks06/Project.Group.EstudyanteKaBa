@@ -8,10 +8,13 @@ namespace EstudyanteKaBa.Models
 {
     public abstract class Person(string name, int age)
     {
-        // Encapsulation: Using properties to protect the data
+        // Encapsulation: A primary constructor on an abstract class
+        // protects the data as the class itself can't be instantiated
         public string Name { get; set; } = name;
         public int Age { get; set; } = age;
 
+        // Polymorphism is applied here: The derived class must
+        // define their own rule
         public abstract bool VerifyDocuments();
     }
 }
