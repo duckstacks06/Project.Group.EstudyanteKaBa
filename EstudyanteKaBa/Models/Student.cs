@@ -6,16 +6,12 @@ using System.Threading.Tasks;
 
 namespace EstudyanteKaBa.Models
 {
+    // INHERITANCE: gets Name, Age and PhysicalCard from Person
     public class Student(string name, int age, StudentIdCard physicalCard)
-        : Person(name, age)
+        : Person(name, age, physicalCard)
     {
-        // Composition: The Student "Has-A" physical ID card
-        public StudentIdCard PhysicalCard { get; set; } = physicalCard;
+        public override bool VerifyDocuments() => true;
 
-        /// Polymorphism: Regular students are inherently valid.
-        public override bool VerifyDocuments()
-        {
-            return true;
-        }
+        public override string DescribeVerdict() => "All documents were valid.";
     }
 }

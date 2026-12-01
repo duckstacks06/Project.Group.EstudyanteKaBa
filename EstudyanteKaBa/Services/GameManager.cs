@@ -2,43 +2,63 @@
 using EstudyanteKaBa.Models;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
 namespace EstudyanteKaBa.Services
 {
+    // Owns ALL game rules and state. Forms only ask it questions and display answers.
     public static class GameManager
     {
-        private static readonly Random _random = new();
-        public static Dictionary<string, string> SystemDatabase { get; set; } = new();
+        public const int MaxMistakes = 3;
 
-        // Track the structural states for the active game session
-        public static Person CurrentVisitor { get; set; } = null!;
-        public static int Score { get; set; } = 0;
-        public static int Mistakes { get; set; } = 0;
+        // ENCAPSULATION: anyone can READ these, only GameManager can CHANGE them
+        public static Person CurrentVisitor { get; private set; } = null!;
+        public static StudentRecord CurrentRecord { get; private set; } = null!;
+        public static int Score { get; private set; }
+        public static int Mistakes { get; private set; }
 
-        private static readonly string[] Names = { "Juan", "Maria", "Pedro", "Kiko", "Luningning" };
-        private static readonly string[] Majors = { "BSCS", "BSIT", "BSA", "BSEE" };
+        public static bool IsGameOver => Mistakes >= MaxMistakes;
+
+        // Call at the start of every new game
+        public static void Reset()
+        {
+            Score = 0;
+            Mistakes = 0;
+        }
 
         public static void ProgressToNextVisitor()
         {
-            string name = Names[_random.Next(Names.Length)];
-            int age = _random.Next(18, 25);
-            string major = Majors[_random.Next(Majors.Length)];
-            string correctId = _random.Next(100000, 999999).ToString();
+            var (visitor, record) = VisitorFactory.CreateRandomVisitor();
+            CurrentVisitor = visitor;
+            CurrentRecord = record;
 
-            SystemDatabase[name] = correctId;
+            // Developer safety net (only runs in Debug builds):
+            // the "answer key" and the visible card data must agree.
+            Debug.Assert(
+                visitor.VerifyDocuments() == DocumentsMatchRecord(visitor, record),
+                "A visitor's card flaw is not visible to the player!");
+        }
 
-            // 80% Students, 20% Anomalies
-            if (_random.Next(1, 101) <= 80)
-            {
-                CurrentVisitor = StudentFactory.CreateStudent(name, age, correctId, major);
-            }
-            else
-            {
-                CurrentVisitor = AnomalyFactory.CreateIdMismatchAnomaly(name, age, correctId, major);
-            }
+        public static DecisionResult Decide(bool approved)
+        {
+            bool visitorIsValid = CurrentVisitor.VerifyDocuments();
+            bool correct = approved == visitorIsValid;
+
+            if (correct) Score++;
+            else Mistakes++;
+
+            return new DecisionResult(correct, CurrentVisitor.DescribeVerdict());
+        }
+
+        private static bool DocumentsMatchRecord(Person person, StudentRecord record)
+        {
+            StudentIdCard card = person.PhysicalCard;
+            return card.IdNumber == record.IdNumber
+                && card.Major == record.Major
+                && card.ExpiryYear >= DateTime.Now.Year;
         }
     }
 }

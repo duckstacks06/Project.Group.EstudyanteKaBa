@@ -9,25 +9,44 @@ namespace EstudyanteKaBa.Factories
 {
     public static class AnomalyFactory
     {
-        private static readonly Random _random = new();
-
-        /// <summary>
-        /// Instantiates a forged StudentIdCard blueprint containing data that breaks ledger synchronization.
-        /// </summary>
-        public static Anomaly CreateIdMismatchAnomaly(string name, int age, string accurateId, string major)
+        // THE MENU of anomaly types. To add a new one, add ONE line here.
+        private static readonly List<Func<string, int, StudentRecord, Anomaly>> _creators = new()
         {
-            // Generate a fake ID string that is guaranteed to not match the system's accurate registry ID
-            string forgedId = _random.Next(100000, 999999).ToString();
-            while (forgedId == accurateId)
-            { 
-                forgedId = _random.Next(100000, 999999).ToString();
-            }
+            CreateIdMismatch,
+            CreateWrongMajor,
+            CreateExpiredCard,
+        };
 
-            // Print the card using the exact same blueprint structure, but with corrupt values
-            StudentIdCard fakeCard = new StudentIdCard(forgedId, major);
+        public static Anomaly CreateRandomAnomaly(string name, int age, StudentRecord record)
+        {
+            var create = _creators[GameData.Rng.Next(_creators.Count)];
+            return create(name, age, record);
+        }
 
-            // Hand the forged card over to the Anomaly threat instance
-            return new Anomaly(name, age, "ID_Mismatch", fakeCard);
+        // Each method prints a card with exactly ONE visible flaw.
+
+        private static Anomaly CreateIdMismatch(string name, int age, StudentRecord record)
+        {
+            string forgedId = GameData.NewIdNumber();
+            while (forgedId == record.IdNumber)
+                forgedId = GameData.NewIdNumber();
+
+            var card = new StudentIdCard(forgedId, record.Major, GameData.ValidExpiryYear());
+            return new IdMismatchAnomaly(name, age, card);
+        }
+
+        private static Anomaly CreateWrongMajor(string name, int age, StudentRecord record)
+        {
+            string wrongMajor = GameData.Pick(GameData.Majors.Where(m => m != record.Major).ToList());
+
+            var card = new StudentIdCard(record.IdNumber, wrongMajor, GameData.ValidExpiryYear());
+            return new WrongMajorAnomaly(name, age, card);
+        }
+
+        private static Anomaly CreateExpiredCard(string name, int age, StudentRecord record)
+        {
+            var card = new StudentIdCard(record.IdNumber, record.Major, GameData.ExpiredYear());
+            return new ExpiredCardAnomaly(name, age, card);
         }
     }
 }

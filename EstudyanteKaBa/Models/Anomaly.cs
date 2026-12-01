@@ -6,19 +6,17 @@ using System.Threading.Tasks;
 
 namespace EstudyanteKaBa.Models
 {
-    /// An entity mimicking a human but containing falsified info.
-    public class Anomaly(string name, int age, string flawType, StudentIdCard fakeCard)
-        : Person(name, age)
+    // Abstract middle layer: Person -> Anomaly -> specific anomaly.
+    // Everything shared by ALL anomalies lives here.
+    public abstract class Anomaly(string name, int age, StudentIdCard fakeCard)
+        : Person(name, age, fakeCard)
     {
-        public string FlawType { get; set; } = flawType;
+        // Each anomaly type explains its own flaw
+        public abstract string FlawType { get; }
 
-        // Composition: The Anomaly also "Has-A" physical ID card, but its parameters are flawed.
-        public StudentIdCard PhysicalCard { get; set; } = fakeCard;
+        // Anomalies always fail validation
+        public override bool VerifyDocuments() => false;
 
-        /// Polymorphism: Anomalies are security threats and always fail validation.
-        public override bool VerifyDocuments()
-        {
-            return false;
-        }
+        public sealed override string DescribeVerdict() => $"Anomaly: {FlawType}.";
     }
 }

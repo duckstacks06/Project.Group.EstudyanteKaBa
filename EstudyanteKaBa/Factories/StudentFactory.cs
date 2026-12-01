@@ -9,14 +9,11 @@ namespace EstudyanteKaBa.Factories
 {
     public static class StudentFactory
     {
-        /// Instantiates a clean StudentIdCard blueprint and attaches it to a valid Student.
-        public static Student CreateStudent(string name, int age, string accurateId, string major)
+        // Prints a card that matches the registry exactly
+        public static Student CreateStudent(string name, int age, StudentRecord record)
         {
-            // Print a blueprint with accurate data matching the ledger
-            StudentIdCard accurateCard = new StudentIdCard(accurateId, major);
-
-            // Hand the printed card to a brand new Student instance
-            return new Student(name, age, accurateCard);
+            var card = new StudentIdCard(record.IdNumber, record.Major, GameData.ValidExpiryYear());
+            return new Student(name, age, card);
         }
     }
 }
