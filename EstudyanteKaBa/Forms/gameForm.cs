@@ -90,5 +90,10 @@ namespace EstudyanteKaBa
             else
                 StartNewRound();
         }
+
+        private void lblScore_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

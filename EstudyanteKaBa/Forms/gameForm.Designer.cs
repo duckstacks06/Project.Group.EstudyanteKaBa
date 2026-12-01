@@ -89,6 +89,7 @@
             lblScore.Size = new Size(63, 20);
             lblScore.TabIndex = 5;
             lblScore.Text = "lblScore";
+            lblScore.Click += lblScore_Click;
             // 
             // lblMistakes
             // 

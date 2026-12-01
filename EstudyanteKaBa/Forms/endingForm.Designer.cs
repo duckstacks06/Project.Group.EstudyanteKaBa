@@ -28,18 +28,38 @@
         /// </summary>
         private void InitializeComponent()
         {
+            endingReturn = new Button();
             SuspendLayout();
+            // 
+            // endingReturn
+            // 
+            endingReturn.AccessibleRole = AccessibleRole.None;
+            endingReturn.BackColor = SystemColors.ActiveCaptionText;
+            endingReturn.Cursor = Cursors.Hand;
+            endingReturn.FlatStyle = FlatStyle.Popup;
+            endingReturn.ForeColor = SystemColors.ButtonHighlight;
+            endingReturn.Location = new Point(457, 241);
+            endingReturn.Name = "endingReturn";
+            endingReturn.RightToLeft = RightToLeft.No;
+            endingReturn.Size = new Size(46, 58);
+            endingReturn.TabIndex = 1;
+            endingReturn.Text = "^";
+            endingReturn.UseVisualStyleBackColor = false;
+            endingReturn.Click += endingReturn_Click;
             // 
             // endingForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ControlText;
+            Controls.Add(endingReturn);
             Name = "endingForm";
             Size = new Size(960, 540);
             ResumeLayout(false);
         }
 
         #endregion
+
+        private Button endingReturn;
     }
 }
