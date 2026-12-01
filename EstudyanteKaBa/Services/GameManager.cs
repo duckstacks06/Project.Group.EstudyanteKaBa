@@ -11,32 +11,33 @@ namespace EstudyanteKaBa.Services
     public static class GameManager
     {
         private static readonly Random _random = new();
-
-        // Secure ledger sitting safely on the player's desk database
         public static Dictionary<string, string> SystemDatabase { get; set; } = new();
+
+        // Track the structural states for the active game session
+        public static Person CurrentVisitor { get; set; } = null!;
+        public static int Score { get; set; } = 0;
+        public static int Mistakes { get; set; } = 0;
 
         private static readonly string[] Names = { "Juan", "Maria", "Pedro", "Kiko", "Luningning" };
         private static readonly string[] Majors = { "BSCS", "BSIT", "BSA", "BSEE" };
 
-        public static Person SpawnNextVisitor()
+        public static void ProgressToNextVisitor()
         {
-            // 1. Generate base parameters
             string name = Names[_random.Next(Names.Length)];
             int age = _random.Next(18, 25);
             string major = Majors[_random.Next(Majors.Length)];
             string correctId = _random.Next(100000, 999999).ToString();
 
-            // 2. Lock the expected ID into the secure desk database system
             SystemDatabase[name] = correctId;
 
-            // 3. Roll a 50/50 chance to test both Student and Anomaly evenly
-            if (_random.Next(1, 101) <= 50)
+            // 80% Students, 20% Anomalies
+            if (_random.Next(1, 101) <= 80)
             {
-                return StudentFactory.CreateStudent(name, age, correctId, major);
+                CurrentVisitor = StudentFactory.CreateStudent(name, age, correctId, major);
             }
             else
             {
-                return AnomalyFactory.CreateIdMismatchAnomaly(name, age, correctId, major);
+                CurrentVisitor = AnomalyFactory.CreateIdMismatchAnomaly(name, age, correctId, major);
             }
         }
     }

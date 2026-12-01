@@ -57,7 +57,8 @@ namespace EstudyanteKaBa.Forms
                 Debug.WriteLine($"\n--- VISITOR #{i} APPROACHES THE DESK ---");
 
                 // 1. The factory generates a random person and updates the system registry
-                Person visitor = GameManager.SpawnNextVisitor();
+                GameManager.ProgressToNextVisitor();
+                Person visitor = GameManager.CurrentVisitor!;
 
                 // 2. Retrieve their physical paper card data
                 string physicalCardId = "";
