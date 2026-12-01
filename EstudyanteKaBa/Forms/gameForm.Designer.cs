@@ -36,6 +36,12 @@
             lblMistakes = new Label();
             btnApprove = new Button();
             btnDeny = new Button();
+            btnInspectCard = new Button();
+            btnInspectLedger = new Button();
+            pnlLedgerStage = new Panel();
+            pnlCardStage = new Panel();
+            pnlLedgerStage.SuspendLayout();
+            pnlCardStage.SuspendLayout();
             SuspendLayout();
             // 
             // gameOver
@@ -66,7 +72,7 @@
             // lblLedgerId
             // 
             lblLedgerId.AutoSize = true;
-            lblLedgerId.Location = new Point(216, 237);
+            lblLedgerId.Location = new Point(38, 54);
             lblLedgerId.Name = "lblLedgerId";
             lblLedgerId.Size = new Size(85, 20);
             lblLedgerId.TabIndex = 3;
@@ -75,7 +81,7 @@
             // lblCardId
             // 
             lblCardId.AutoSize = true;
-            lblCardId.Location = new Point(655, 249);
+            lblCardId.Location = new Point(204, 51);
             lblCardId.Name = "lblCardId";
             lblCardId.Size = new Size(70, 20);
             lblCardId.TabIndex = 4;
@@ -89,7 +95,6 @@
             lblScore.Size = new Size(63, 20);
             lblScore.TabIndex = 5;
             lblScore.Text = "lblScore";
-            lblScore.Click += lblScore_Click;
             // 
             // lblMistakes
             // 
@@ -132,22 +137,81 @@
             btnDeny.UseVisualStyleBackColor = true;
             btnDeny.Click += btnDeny_Click;
             // 
+            // btnInspectCard
+            // 
+            btnInspectCard.AccessibleRole = AccessibleRole.None;
+            btnInspectCard.AutoSize = true;
+            btnInspectCard.Cursor = Cursors.Hand;
+            btnInspectCard.FlatStyle = FlatStyle.Popup;
+            btnInspectCard.ForeColor = SystemColors.ActiveCaptionText;
+            btnInspectCard.Location = new Point(641, 358);
+            btnInspectCard.Name = "btnInspectCard";
+            btnInspectCard.RightToLeft = RightToLeft.No;
+            btnInspectCard.Size = new Size(101, 58);
+            btnInspectCard.TabIndex = 9;
+            btnInspectCard.Text = "Inspect Card";
+            btnInspectCard.UseVisualStyleBackColor = true;
+            btnInspectCard.MouseEnter += btnInspectCard_MouseEnter;
+            btnInspectCard.MouseLeave += btnInspectCard_MouseLeave;
+            // 
+            // btnInspectLedger
+            // 
+            btnInspectLedger.AccessibleRole = AccessibleRole.None;
+            btnInspectLedger.AutoSize = true;
+            btnInspectLedger.Cursor = Cursors.Hand;
+            btnInspectLedger.FlatStyle = FlatStyle.Popup;
+            btnInspectLedger.ForeColor = SystemColors.ActiveCaptionText;
+            btnInspectLedger.Location = new Point(212, 358);
+            btnInspectLedger.Name = "btnInspectLedger";
+            btnInspectLedger.RightToLeft = RightToLeft.No;
+            btnInspectLedger.Size = new Size(116, 58);
+            btnInspectLedger.TabIndex = 10;
+            btnInspectLedger.Text = "Inspect Ledger";
+            btnInspectLedger.UseVisualStyleBackColor = true;
+            btnInspectLedger.MouseEnter += btnInspectLedger_MouseEnter;
+            btnInspectLedger.MouseLeave += btnInspectLedger_MouseLeave;
+            // 
+            // pnlLedgerStage
+            // 
+            pnlLedgerStage.BackColor = SystemColors.Highlight;
+            pnlLedgerStage.Controls.Add(lblLedgerId);
+            pnlLedgerStage.Location = new Point(3, 0);
+            pnlLedgerStage.Name = "pnlLedgerStage";
+            pnlLedgerStage.Size = new Size(181, 178);
+            pnlLedgerStage.TabIndex = 11;
+            pnlLedgerStage.MouseLeave += pnlLedgerStage_MouseLeave;
+            // 
+            // pnlCardStage
+            // 
+            pnlCardStage.BackColor = SystemColors.ActiveCaption;
+            pnlCardStage.Controls.Add(lblCardId);
+            pnlCardStage.Location = new Point(444, 3);
+            pnlCardStage.Name = "pnlCardStage";
+            pnlCardStage.Size = new Size(319, 262);
+            pnlCardStage.TabIndex = 12;
+            pnlCardStage.MouseLeave += pnlCardStage_MouseLeave;
+            // 
             // gameForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ControlDarkDark;
+            Controls.Add(pnlCardStage);
+            Controls.Add(pnlLedgerStage);
+            Controls.Add(btnInspectLedger);
+            Controls.Add(btnInspectCard);
             Controls.Add(btnDeny);
             Controls.Add(btnApprove);
             Controls.Add(lblMistakes);
             Controls.Add(lblScore);
-            Controls.Add(lblCardId);
-            Controls.Add(lblLedgerId);
             Controls.Add(lblVisitorName);
             Controls.Add(gameOver);
             Name = "gameForm";
             Size = new Size(960, 540);
-            Load += gameForm_Load;
+            pnlLedgerStage.ResumeLayout(false);
+            pnlLedgerStage.PerformLayout();
+            pnlCardStage.ResumeLayout(false);
+            pnlCardStage.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -162,5 +226,9 @@
         private Label lblMistakes;
         public Button btnApprove;
         public Button btnDeny;
+        public Button btnInspectCard;
+        public Button btnInspectLedger;
+        private Panel pnlLedgerStage;
+        private Panel pnlCardStage;
     }
 }

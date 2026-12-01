@@ -1,4 +1,6 @@
-﻿using EstudyanteKaBa.Forms;
+﻿using System;
+using System.Windows.Forms;
+using EstudyanteKaBa.Forms;
 using EstudyanteKaBa.Models;
 using EstudyanteKaBa.Services;
 using System;
@@ -15,85 +17,141 @@ namespace EstudyanteKaBa
 {
     public partial class gameForm : UserControl
     {
-        private masterForm _mainForm;
+        private masterForm _mainForm; //
 
-        public gameForm(masterForm mainForm)
+        public gameForm(masterForm mainForm) //
         {
-            InitializeComponent();
-            _mainForm = mainForm;
+            InitializeComponent(); //
+            _mainForm = mainForm; //
 
-            GameManager.Reset();   // any path into this screen = a fresh game
-            StartNewRound();
+            GameManager.Reset();   //
+            StartNewRound(); //
         }
 
-        private void gameForm_Load(object sender, EventArgs e)
+        private void gameForm_Load(object sender, EventArgs e) //
         {
         }
 
-        private void gameOver_Click(object sender, EventArgs e)
+        private void gameOver_Click(object sender, EventArgs e) //
         {
-            _mainForm.ShowScreen(new endingForm(_mainForm));
+            _mainForm.ShowScreen(new endingForm(_mainForm)); //
         }
 
-        private void StartNewRound()
+        private void StartNewRound() //
         {
-            GameManager.ProgressToNextVisitor();
-            ShowVisitor();
-            ShowStats();
+            GameManager.ProgressToNextVisitor(); //
+            ShowVisitor(); //
+            ShowStats(); //
+            ResetInspectionDesk();
         }
 
-        // DISPLAY ONLY: reads data, never decides anything
-        private void ShowVisitor()
+        private void ShowVisitor() //
         {
-            Person visitor = GameManager.CurrentVisitor;
-            StudentRecord record = GameManager.CurrentRecord;
-            StudentIdCard card = visitor.PhysicalCard;   // no "is Student / is Anomaly" needed
+            Person visitor = GameManager.CurrentVisitor; //
+            StudentRecord record = GameManager.CurrentRecord; //
+            StudentIdCard card = visitor.PhysicalCard;   //
 
-            lblVisitorName.Text = $"Name: {visitor.Name}";
-            lblLedgerId.Text = $"System Record: ID {record.IdNumber} | {record.Major}";
-            lblCardId.Text = $"ID Card: {card.IdNumber} | {card.Major} | Valid until {card.ExpiryYear}";
+            lblVisitorName.Text = $"Name: {visitor.Name}"; //
+            lblLedgerId.Text = $"System Record:\nID: {record.IdNumber}\nCourse: {record.Major}"; //
+            lblCardId.Text = $"STUDENT ID CARD\nID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}"; //
         }
 
-        private void ShowStats()
+        private void ShowStats() //
         {
-            lblScore.Text = $"Score: {GameManager.Score}";
-            lblMistakes.Text = $"Mistakes: {GameManager.Mistakes}";
+            lblScore.Text = $"Score: {GameManager.Score}"; //
+            lblMistakes.Text = $"Mistakes: {GameManager.Mistakes}"; //
         }
 
-        private void btnApprove_Click(object sender, EventArgs e)
+        private void ResetInspectionDesk()
         {
-            ProcessPlayerDecision(true);
+            pnlCardStage.Visible = false;
+            pnlLedgerStage.Visible = false;
         }
 
-        private void btnDeny_Click(object sender, EventArgs e)
+        // --- 🖱️ BUG-FREE SEPARATED HOVER MECHANICS (FIXED FOR CHILD LABELS) ---
+
+        // CARD TRIGGER
+        private void btnInspectCard_MouseEnter(object sender, EventArgs e)
         {
-            ProcessPlayerDecision(false);
+            pnlCardStage.BringToFront();
+            pnlCardStage.Visible = true;
         }
 
-        private void ProcessPlayerDecision(bool approved)
+        private void btnInspectCard_MouseLeave(object sender, EventArgs e)
         {
-            DecisionResult result = GameManager.Decide(approved);
-
-            if (result.Correct)
+            // Only hide if the cursor didn't move onto the panel surface
+            if (!pnlCardStage.ClientRectangle.Contains(pnlCardStage.PointToClient(Cursor.Position)))
             {
-                MessageBox.Show("Correct choice!\n" + result.Explanation,
-                    "Security Guard Desk", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                pnlCardStage.Visible = false;
+            }
+        }
+
+        private void pnlCardStage_MouseLeave(object sender, EventArgs e)
+        {
+            // Clear check: Did the mouse REALLY leave the panel's outer boundaries?
+            if (!pnlCardStage.ClientRectangle.Contains(pnlCardStage.PointToClient(Cursor.Position)))
+            {
+                pnlCardStage.Visible = false;
+            }
+        }
+
+        // LEDGER TRIGGER (FIXED)
+        private void btnInspectLedger_MouseEnter(object sender, EventArgs e)
+        {
+            pnlLedgerStage.BringToFront();
+            pnlLedgerStage.Visible = true;
+        }
+
+        private void btnInspectLedger_MouseLeave(object sender, EventArgs e)
+        {
+            // Only hide if the cursor didn't move onto the ledger panel area
+            if (!pnlLedgerStage.ClientRectangle.Contains(pnlLedgerStage.PointToClient(Cursor.Position)))
+            {
+                pnlLedgerStage.Visible = false;
+            }
+        }
+
+        private void pnlLedgerStage_MouseLeave(object sender, EventArgs e)
+        {
+            // Clear check: Stops child text labels from triggering accidental close calls!
+            if (!pnlLedgerStage.ClientRectangle.Contains(pnlLedgerStage.PointToClient(Cursor.Position)))
+            {
+                pnlLedgerStage.Visible = false;
+            }
+        }
+
+        // --- ACTION CONTROLS ---
+
+        private void btnApprove_Click(object sender, EventArgs e) //
+        {
+            ProcessPlayerDecision(true); //
+        }
+
+        private void btnDeny_Click(object sender, EventArgs e) //
+        {
+            ProcessPlayerDecision(false); //
+        }
+
+        private void ProcessPlayerDecision(bool approved) //
+        {
+            DecisionResult result = GameManager.Decide(approved); //
+
+            if (result.Correct) //
+            {
+                MessageBox.Show("Correct choice!\n" + result.Explanation, //
+                    "Security Guard Desk", MessageBoxButtons.OK, MessageBoxIcon.Information); //
             }
             else
             {
-                MessageBox.Show("Wrong choice! Security breach detected!\n" + result.Explanation,
-                    "WARNING", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Wrong choice! Security breach detected!\n" + result.Explanation, //
+                    "WARNING", MessageBoxButtons.OK, MessageBoxIcon.Error); //
             }
 
-            if (GameManager.IsGameOver)
-                _mainForm.ShowScreen(new endingForm(_mainForm));
+            if (GameManager.IsGameOver) //
+                _mainForm.ShowScreen(new endingForm(_mainForm)); //
             else
-                StartNewRound();
-        }
-
-        private void lblScore_Click(object sender, EventArgs e)
-        {
-
+                StartNewRound(); //
         }
     }
 }
+
