@@ -25,5 +25,10 @@ namespace EstudyanteKaBa.Forms
         {
 
         }
+
+        private void endingReturn_Click(object sender, EventArgs e)
+        {
+            _mainForm.ShowScreen(new menuForm(_mainForm));
+        }
     }
 }

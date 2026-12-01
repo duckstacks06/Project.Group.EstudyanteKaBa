@@ -1,7 +1,10 @@
-﻿using System;
+﻿using EstudyanteKaBa.Models;
+using EstudyanteKaBa.Services;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -12,6 +15,9 @@ namespace EstudyanteKaBa.Forms
 {
     public partial class masterForm : Form
     {
+        // Remember which screen is showing instead of guessing with Controls[0]
+        private UserControl? _currentScreen;
+
         public masterForm()
         {
             InitializeComponent();
@@ -19,26 +25,21 @@ namespace EstudyanteKaBa.Forms
 
         private void masterForm_Load(object sender, EventArgs e)
         {
-            // shows the main menu
             ShowScreen(new menuForm(this));
         }
 
-        // the function that handles switching of screens
+        // The ONLY place screens are swapped
         public void ShowScreen(UserControl nextScreen)
         {
-            // clean up the previous screen
-            if (this.Controls.Count > 0)
+            if (_currentScreen != null)
             {
-                Control currentControl = this.Controls[0];
-                this.Controls.Remove(currentControl);
-                currentControl.Dispose();
+                Controls.Remove(_currentScreen);
+                _currentScreen.Dispose();
             }
 
-            // configure the new screen to fill the stage
             nextScreen.Dock = DockStyle.Fill;
-
-            // add and display it
-            this.Controls.Add(nextScreen);
+            Controls.Add(nextScreen);
+            _currentScreen = nextScreen;
         }
     }
 }

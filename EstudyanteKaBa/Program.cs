@@ -1,3 +1,5 @@
+using EstudyanteKaBa.Models;
+
 namespace EstudyanteKaBa.Forms;
 
 internal static class Program
