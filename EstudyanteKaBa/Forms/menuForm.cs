@@ -1,4 +1,5 @@
-﻿using System;
+﻿using EstudyanteKaBa.Services;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -18,6 +19,9 @@ namespace EstudyanteKaBa.Forms
         {
             InitializeComponent();
             _mainForm = mainForm;
+
+            BackgroundImage = AssetManager.GetImage(AssetNames.BgMenu);
+            BackgroundImageLayout = ImageLayout.Stretch;
         }
 
         private void menuForm_Load(object sender, EventArgs e)
@@ -27,6 +31,7 @@ namespace EstudyanteKaBa.Forms
 
         private void menuEnroll_Click(object sender, EventArgs e)
         {
+            AudioManager.PlaySfx(AssetNames.SfxClick);
             // opens game form
             _mainForm.ShowScreen(new gameForm(_mainForm));
         }

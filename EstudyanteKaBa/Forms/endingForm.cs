@@ -1,4 +1,5 @@
-﻿using System;
+﻿using EstudyanteKaBa.Services;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -28,6 +29,7 @@ namespace EstudyanteKaBa.Forms
 
         private void endingReturn_Click(object sender, EventArgs e)
         {
+            AudioManager.PlayMusic(AssetNames.MusicMenu);
             _mainForm.ShowScreen(new menuForm(_mainForm));
         }
     }
