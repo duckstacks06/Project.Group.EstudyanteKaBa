@@ -26,6 +26,11 @@ namespace EstudyanteKaBa
 
             GameManager.Reset();   //
             StartNewRound(); //
+
+            BackgroundImage = AssetManager.GetImage(AssetNames.BgOffice);
+            BackgroundImageLayout = ImageLayout.Stretch;
+            DoubleBuffered = true;
+            AudioManager.PlayMusic(AssetNames.MusicGame);
         }
 
         private void gameForm_Load(object sender, EventArgs e) //
@@ -51,6 +56,7 @@ namespace EstudyanteKaBa
             StudentRecord record = GameManager.CurrentRecord; //
             StudentIdCard card = visitor.PhysicalCard;   //
 
+            picVisitor.Image = AssetManager.GetPortrait(visitor.Name);
             lblVisitorName.Text = $"Name: {visitor.Name}"; //
             lblLedgerId.Text = $"System Record:\nID: {record.IdNumber}\nCourse: {record.Major}"; //
             lblCardId.Text = $"Name: {visitor.Name}\nAge: {visitor.Age}\nStudent ID:\nID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}"; //
@@ -136,6 +142,8 @@ namespace EstudyanteKaBa
         {
             DecisionResult result = GameManager.Decide(approved); //
 
+            AudioManager.PlaySfx(result.Correct ? AssetNames.SfxCorrect : AssetNames.SfxWrong);
+
             if (result.Correct) //
             {
                 MessageBox.Show("Correct choice!\n" + result.Explanation, //
@@ -151,6 +159,11 @@ namespace EstudyanteKaBa
                 _mainForm.ShowScreen(new endingForm(_mainForm)); //
             else
                 StartNewRound(); //
+        }
+
+        private void picVisitor_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

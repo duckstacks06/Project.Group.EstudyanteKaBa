@@ -21,10 +21,12 @@ namespace EstudyanteKaBa.Forms
         public masterForm()
         {
             InitializeComponent();
+            FormClosing += (s, e) => AudioManager.StopMusic();
         }
 
         private void masterForm_Load(object sender, EventArgs e)
         {
+            AudioManager.PlayMusic(AssetNames.MusicMenu);
             ShowScreen(new menuForm(this));
         }
 
