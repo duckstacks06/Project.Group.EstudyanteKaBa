@@ -53,7 +53,7 @@ namespace EstudyanteKaBa
 
             lblVisitorName.Text = $"Name: {visitor.Name}"; //
             lblLedgerId.Text = $"System Record:\nID: {record.IdNumber}\nCourse: {record.Major}"; //
-            lblCardId.Text = $"STUDENT ID CARD\nID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}"; //
+            lblCardId.Text = $"Name: {visitor.Name}\nAge: {visitor.Age}\nStudent ID:\nID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}"; //
         }
 
         private void ShowStats() //

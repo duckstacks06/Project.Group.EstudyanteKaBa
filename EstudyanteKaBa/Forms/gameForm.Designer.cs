@@ -63,7 +63,7 @@
             // lblVisitorName
             // 
             lblVisitorName.AutoSize = true;
-            lblVisitorName.Location = new Point(212, 191);
+            lblVisitorName.Location = new Point(38, 34);
             lblVisitorName.Name = "lblVisitorName";
             lblVisitorName.Size = new Size(108, 20);
             lblVisitorName.TabIndex = 2;
@@ -81,7 +81,7 @@
             // lblCardId
             // 
             lblCardId.AutoSize = true;
-            lblCardId.Location = new Point(204, 51);
+            lblCardId.Location = new Point(21, 31);
             lblCardId.Name = "lblCardId";
             lblCardId.Size = new Size(70, 20);
             lblCardId.TabIndex = 4;
@@ -112,7 +112,7 @@
             btnApprove.Cursor = Cursors.Hand;
             btnApprove.FlatStyle = FlatStyle.Popup;
             btnApprove.ForeColor = SystemColors.ActiveCaptionText;
-            btnApprove.Location = new Point(393, 358);
+            btnApprove.Location = new Point(212, 438);
             btnApprove.Name = "btnApprove";
             btnApprove.RightToLeft = RightToLeft.No;
             btnApprove.Size = new Size(76, 58);
@@ -128,7 +128,7 @@
             btnDeny.Cursor = Cursors.Hand;
             btnDeny.FlatStyle = FlatStyle.Popup;
             btnDeny.ForeColor = SystemColors.ActiveCaptionText;
-            btnDeny.Location = new Point(484, 358);
+            btnDeny.Location = new Point(689, 438);
             btnDeny.Name = "btnDeny";
             btnDeny.RightToLeft = RightToLeft.No;
             btnDeny.Size = new Size(53, 58);
@@ -158,6 +158,7 @@
             // 
             btnInspectLedger.AccessibleRole = AccessibleRole.None;
             btnInspectLedger.AutoSize = true;
+            btnInspectLedger.BackColor = SystemColors.ControlDarkDark;
             btnInspectLedger.Cursor = Cursors.Hand;
             btnInspectLedger.FlatStyle = FlatStyle.Popup;
             btnInspectLedger.ForeColor = SystemColors.ActiveCaptionText;
@@ -167,7 +168,7 @@
             btnInspectLedger.Size = new Size(116, 58);
             btnInspectLedger.TabIndex = 10;
             btnInspectLedger.Text = "Inspect Ledger";
-            btnInspectLedger.UseVisualStyleBackColor = true;
+            btnInspectLedger.UseVisualStyleBackColor = false;
             btnInspectLedger.MouseEnter += btnInspectLedger_MouseEnter;
             btnInspectLedger.MouseLeave += btnInspectLedger_MouseLeave;
             // 
@@ -175,9 +176,10 @@
             // 
             pnlLedgerStage.BackColor = SystemColors.Highlight;
             pnlLedgerStage.Controls.Add(lblLedgerId);
+            pnlLedgerStage.Controls.Add(lblVisitorName);
             pnlLedgerStage.Location = new Point(3, 0);
             pnlLedgerStage.Name = "pnlLedgerStage";
-            pnlLedgerStage.Size = new Size(181, 178);
+            pnlLedgerStage.Size = new Size(298, 265);
             pnlLedgerStage.TabIndex = 11;
             pnlLedgerStage.MouseLeave += pnlLedgerStage_MouseLeave;
             // 
@@ -204,7 +206,6 @@
             Controls.Add(btnApprove);
             Controls.Add(lblMistakes);
             Controls.Add(lblScore);
-            Controls.Add(lblVisitorName);
             Controls.Add(gameOver);
             Name = "gameForm";
             Size = new Size(960, 540);
