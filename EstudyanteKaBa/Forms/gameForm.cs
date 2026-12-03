@@ -31,6 +31,15 @@ namespace EstudyanteKaBa
             BackgroundImageLayout = ImageLayout.Stretch;
             DoubleBuffered = true;
             AudioManager.PlayMusic(AssetNames.MusicGame);
+
+            // Set panels to images
+            pnlLedgerStage.BackgroundImage = AssetManager.GetImage(AssetNames.BgMenu);
+            pnlLedgerStage.BackgroundImageLayout = ImageLayout.Stretch;
+
+            // Set button styles to be flat and transparent
+            btnInspectLedger.FlatAppearance.BorderSize = 0;
+            btnInspectLedger.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            btnInspectLedger.FlatAppearance.MouseDownBackColor = Color.Transparent;
         }
 
         private void gameForm_Load(object sender, EventArgs e) //
@@ -162,6 +171,11 @@ namespace EstudyanteKaBa
         }
 
         private void picVisitor_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnInspectLedger_Click(object sender, EventArgs e)
         {
 
         }
