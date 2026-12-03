@@ -52,15 +52,16 @@
             gameOver.AutoSize = true;
             gameOver.BackColor = Color.Transparent;
             gameOver.Cursor = Cursors.Hand;
-            gameOver.FlatStyle = FlatStyle.Popup;
+            gameOver.FlatAppearance.BorderSize = 0;
+            gameOver.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            gameOver.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            gameOver.FlatStyle = FlatStyle.Flat;
             gameOver.ForeColor = SystemColors.ActiveCaptionText;
-            gameOver.Location = new Point(36, 328);
-            gameOver.Margin = new Padding(3, 2, 3, 2);
+            gameOver.Location = new Point(91, 348);
             gameOver.Name = "gameOver";
             gameOver.RightToLeft = RightToLeft.No;
-            gameOver.Size = new Size(40, 44);
+            gameOver.Size = new Size(58, 73);
             gameOver.TabIndex = 1;
-            gameOver.Text = "^";
             gameOver.UseVisualStyleBackColor = false;
             gameOver.Click += gameOver_Click;
             // 
@@ -68,9 +69,9 @@
             // 
             lblVisitorName.AutoSize = true;
             lblVisitorName.BackColor = Color.Transparent;
-            lblVisitorName.Location = new Point(33, 26);
+            lblVisitorName.Location = new Point(38, 35);
             lblVisitorName.Name = "lblVisitorName";
-            lblVisitorName.Size = new Size(85, 15);
+            lblVisitorName.Size = new Size(108, 20);
             lblVisitorName.TabIndex = 2;
             lblVisitorName.Text = "lblVisitorName";
             // 
@@ -78,9 +79,9 @@
             // 
             lblLedgerId.AutoSize = true;
             lblLedgerId.BackColor = Color.Transparent;
-            lblLedgerId.Location = new Point(33, 52);
+            lblLedgerId.Location = new Point(38, 69);
             lblLedgerId.Name = "lblLedgerId";
-            lblLedgerId.Size = new Size(66, 15);
+            lblLedgerId.Size = new Size(85, 20);
             lblLedgerId.TabIndex = 3;
             lblLedgerId.Text = "lblLedgerId";
             // 
@@ -88,9 +89,9 @@
             // 
             lblCardId.AutoSize = true;
             lblCardId.BackColor = Color.Transparent;
-            lblCardId.Location = new Point(18, 23);
+            lblCardId.Location = new Point(21, 31);
             lblCardId.Name = "lblCardId";
-            lblCardId.Size = new Size(55, 15);
+            lblCardId.Size = new Size(70, 20);
             lblCardId.TabIndex = 4;
             lblCardId.Text = "lblCardId";
             // 
@@ -98,9 +99,10 @@
             // 
             lblScore.AutoSize = true;
             lblScore.BackColor = Color.Transparent;
-            lblScore.Location = new Point(743, 328);
+            lblScore.Font = new Font("Trebuchet MS", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblScore.Location = new Point(679, 280);
             lblScore.Name = "lblScore";
-            lblScore.Size = new Size(49, 15);
+            lblScore.Size = new Size(65, 20);
             lblScore.TabIndex = 5;
             lblScore.Text = "lblScore";
             // 
@@ -108,9 +110,10 @@
             // 
             lblMistakes.AutoSize = true;
             lblMistakes.BackColor = Color.Transparent;
-            lblMistakes.Location = new Point(742, 350);
+            lblMistakes.Font = new Font("Trebuchet MS", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblMistakes.Location = new Point(678, 310);
             lblMistakes.Name = "lblMistakes";
-            lblMistakes.Size = new Size(66, 15);
+            lblMistakes.Size = new Size(85, 20);
             lblMistakes.TabIndex = 6;
             lblMistakes.Text = "lblMistakes";
             // 
@@ -120,15 +123,16 @@
             btnApprove.AutoSize = true;
             btnApprove.BackColor = Color.Transparent;
             btnApprove.Cursor = Cursors.Hand;
-            btnApprove.FlatStyle = FlatStyle.Popup;
+            btnApprove.FlatAppearance.BorderSize = 0;
+            btnApprove.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            btnApprove.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            btnApprove.FlatStyle = FlatStyle.Flat;
             btnApprove.ForeColor = SystemColors.ActiveCaptionText;
-            btnApprove.Location = new Point(186, 328);
-            btnApprove.Margin = new Padding(3, 2, 3, 2);
+            btnApprove.Location = new Point(574, 281);
             btnApprove.Name = "btnApprove";
             btnApprove.RightToLeft = RightToLeft.No;
-            btnApprove.Size = new Size(66, 44);
+            btnApprove.Size = new Size(78, 52);
             btnApprove.TabIndex = 7;
-            btnApprove.Text = "Approve";
             btnApprove.UseVisualStyleBackColor = false;
             btnApprove.Click += btnApprove_Click;
             // 
@@ -138,15 +142,16 @@
             btnDeny.AutoSize = true;
             btnDeny.BackColor = Color.Transparent;
             btnDeny.Cursor = Cursors.Hand;
-            btnDeny.FlatStyle = FlatStyle.Popup;
+            btnDeny.FlatAppearance.BorderSize = 0;
+            btnDeny.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            btnDeny.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            btnDeny.FlatStyle = FlatStyle.Flat;
             btnDeny.ForeColor = SystemColors.ActiveCaptionText;
-            btnDeny.Location = new Point(603, 328);
-            btnDeny.Margin = new Padding(3, 2, 3, 2);
+            btnDeny.Location = new Point(574, 348);
             btnDeny.Name = "btnDeny";
             btnDeny.RightToLeft = RightToLeft.No;
-            btnDeny.Size = new Size(46, 44);
+            btnDeny.Size = new Size(76, 58);
             btnDeny.TabIndex = 8;
-            btnDeny.Text = "Deny";
             btnDeny.UseVisualStyleBackColor = false;
             btnDeny.Click += btnDeny_Click;
             // 
@@ -156,15 +161,16 @@
             btnInspectCard.AutoSize = true;
             btnInspectCard.BackColor = Color.Transparent;
             btnInspectCard.Cursor = Cursors.Hand;
-            btnInspectCard.FlatStyle = FlatStyle.Popup;
+            btnInspectCard.FlatAppearance.BorderSize = 0;
+            btnInspectCard.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            btnInspectCard.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            btnInspectCard.FlatStyle = FlatStyle.Flat;
             btnInspectCard.ForeColor = SystemColors.ActiveCaptionText;
-            btnInspectCard.Location = new Point(561, 268);
-            btnInspectCard.Margin = new Padding(3, 2, 3, 2);
+            btnInspectCard.Location = new Point(467, 281);
             btnInspectCard.Name = "btnInspectCard";
             btnInspectCard.RightToLeft = RightToLeft.No;
-            btnInspectCard.Size = new Size(88, 44);
+            btnInspectCard.Size = new Size(101, 64);
             btnInspectCard.TabIndex = 9;
-            btnInspectCard.Text = "Inspect Card";
             btnInspectCard.UseVisualStyleBackColor = false;
             btnInspectCard.MouseEnter += btnInspectCard_MouseEnter;
             btnInspectCard.MouseLeave += btnInspectCard_MouseLeave;
@@ -175,15 +181,16 @@
             btnInspectLedger.AutoSize = true;
             btnInspectLedger.BackColor = Color.Transparent;
             btnInspectLedger.Cursor = Cursors.Hand;
+            btnInspectLedger.FlatAppearance.BorderSize = 0;
+            btnInspectLedger.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            btnInspectLedger.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btnInspectLedger.FlatStyle = FlatStyle.Flat;
             btnInspectLedger.ForeColor = SystemColors.ActiveCaptionText;
-            btnInspectLedger.Location = new Point(186, 268);
-            btnInspectLedger.Margin = new Padding(3, 2, 3, 2);
+            btnInspectLedger.Location = new Point(206, 285);
             btnInspectLedger.Name = "btnInspectLedger";
             btnInspectLedger.RightToLeft = RightToLeft.No;
-            btnInspectLedger.Size = new Size(102, 44);
+            btnInspectLedger.Size = new Size(118, 89);
             btnInspectLedger.TabIndex = 10;
-            btnInspectLedger.Text = "Inspect Ledger";
             btnInspectLedger.UseVisualStyleBackColor = false;
             btnInspectLedger.Click += btnInspectLedger_Click;
             btnInspectLedger.MouseEnter += btnInspectLedger_MouseEnter;
@@ -195,9 +202,8 @@
             pnlLedgerStage.Controls.Add(lblLedgerId);
             pnlLedgerStage.Controls.Add(lblVisitorName);
             pnlLedgerStage.Location = new Point(3, 0);
-            pnlLedgerStage.Margin = new Padding(3, 2, 3, 2);
             pnlLedgerStage.Name = "pnlLedgerStage";
-            pnlLedgerStage.Size = new Size(261, 199);
+            pnlLedgerStage.Size = new Size(298, 265);
             pnlLedgerStage.TabIndex = 11;
             pnlLedgerStage.MouseLeave += pnlLedgerStage_MouseLeave;
             // 
@@ -205,20 +211,18 @@
             // 
             pnlCardStage.BackColor = SystemColors.ActiveCaption;
             pnlCardStage.Controls.Add(lblCardId);
-            pnlCardStage.Location = new Point(558, 2);
-            pnlCardStage.Margin = new Padding(3, 2, 3, 2);
+            pnlCardStage.Location = new Point(638, 3);
             pnlCardStage.Name = "pnlCardStage";
-            pnlCardStage.Size = new Size(279, 196);
+            pnlCardStage.Size = new Size(319, 261);
             pnlCardStage.TabIndex = 12;
             pnlCardStage.MouseLeave += pnlCardStage_MouseLeave;
             // 
             // picVisitor
             // 
             picVisitor.BackColor = Color.Transparent;
-            picVisitor.Location = new Point(269, 0);
-            picVisitor.Margin = new Padding(3, 2, 3, 2);
+            picVisitor.Location = new Point(307, 0);
             picVisitor.Name = "picVisitor";
-            picVisitor.Size = new Size(284, 199);
+            picVisitor.Size = new Size(325, 265);
             picVisitor.SizeMode = PictureBoxSizeMode.Zoom;
             picVisitor.TabIndex = 13;
             picVisitor.TabStop = false;
@@ -226,7 +230,7 @@
             // 
             // gameForm
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ControlDarkDark;
             Controls.Add(picVisitor);
@@ -239,9 +243,8 @@
             Controls.Add(lblMistakes);
             Controls.Add(lblScore);
             Controls.Add(gameOver);
-            Margin = new Padding(3, 2, 3, 2);
             Name = "gameForm";
-            Size = new Size(840, 405);
+            Size = new Size(960, 540);
             pnlLedgerStage.ResumeLayout(false);
             pnlLedgerStage.PerformLayout();
             pnlCardStage.ResumeLayout(false);
