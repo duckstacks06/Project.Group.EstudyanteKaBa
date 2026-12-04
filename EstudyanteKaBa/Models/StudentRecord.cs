@@ -8,5 +8,5 @@ namespace EstudyanteKaBa.Models
 {
     // What the desk computer says is TRUE about this student.
     // Replaces the old SystemDatabase dictionary.
-    public record StudentRecord(string Name, string IdNumber, string Major);
+    public record StudentRecord(string Name, string IdNumber, string Major, int Age);
 }

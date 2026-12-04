@@ -16,7 +16,7 @@ namespace EstudyanteKaBa.Factories
             int age = GameData.Rng.Next(18, 25);
             string major = GameData.Pick(GameData.Majors);
 
-            var record = new StudentRecord(name, GameData.NewIdNumber(), major);
+            var record = new StudentRecord(name, GameData.NewIdNumber(), major, age);
 
             Person visitor;
             if (GameData.Rng.Next(100) < anomalyChancePercent)
