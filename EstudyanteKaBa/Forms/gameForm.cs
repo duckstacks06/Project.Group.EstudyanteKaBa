@@ -67,7 +67,7 @@ namespace EstudyanteKaBa
 
             picVisitor.Image = AssetManager.GetPortrait(visitor.Name);
             lblVisitorName.Text = $"Name: {visitor.Name}"; //
-            lblLedgerId.Text = $"System Record:\nID: {record.IdNumber}\nCourse: {record.Major}"; //
+            lblLedgerId.Text = $"System Record:\nAge: {record.Age}\nID: {record.IdNumber}\nCourse: {record.Major}"; //
             lblCardId.Text = $"Name: {visitor.Name}\nAge: {visitor.Age}\nStudent ID:\nID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}"; //
         }
 
