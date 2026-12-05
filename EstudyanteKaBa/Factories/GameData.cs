@@ -9,7 +9,7 @@ namespace EstudyanteKaBa.Factories
     // Shared data and helpers for all factories. Change the name pools HERE only.
     public static class GameData
     {
-        public static readonly string[] Names = { "Maria", "Matt", "Franco" };
+        public static readonly string[] Names = { "Maria", "Matt", "Franco", "Kenn" };
         public static readonly string[] Majors = { "BSCS", "BSIT", "BSA", "BSEE" };
 
         public static readonly Random Rng = new();
