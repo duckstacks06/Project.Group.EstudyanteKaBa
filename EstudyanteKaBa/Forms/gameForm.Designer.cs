@@ -69,9 +69,10 @@
             // 
             lblVisitorName.AutoSize = true;
             lblVisitorName.BackColor = Color.Transparent;
+            lblVisitorName.Font = new Font("Trebuchet MS", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblVisitorName.Location = new Point(38, 35);
             lblVisitorName.Name = "lblVisitorName";
-            lblVisitorName.Size = new Size(108, 20);
+            lblVisitorName.Size = new Size(128, 23);
             lblVisitorName.TabIndex = 2;
             lblVisitorName.Text = "lblVisitorName";
             // 
@@ -79,19 +80,22 @@
             // 
             lblLedgerId.AutoSize = true;
             lblLedgerId.BackColor = Color.Transparent;
+            lblLedgerId.Font = new Font("Trebuchet MS", 9F, FontStyle.Bold);
             lblLedgerId.Location = new Point(38, 69);
             lblLedgerId.Name = "lblLedgerId";
-            lblLedgerId.Size = new Size(85, 20);
+            lblLedgerId.Size = new Size(88, 20);
             lblLedgerId.TabIndex = 3;
             lblLedgerId.Text = "lblLedgerId";
+            lblLedgerId.Click += lblLedgerId_Click;
             // 
             // lblCardId
             // 
             lblCardId.AutoSize = true;
             lblCardId.BackColor = Color.Transparent;
+            lblCardId.Font = new Font("Trebuchet MS", 9F, FontStyle.Bold);
             lblCardId.Location = new Point(21, 31);
             lblCardId.Name = "lblCardId";
-            lblCardId.Size = new Size(70, 20);
+            lblCardId.Size = new Size(71, 20);
             lblCardId.TabIndex = 4;
             lblCardId.Text = "lblCardId";
             // 
