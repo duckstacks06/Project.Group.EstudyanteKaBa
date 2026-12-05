@@ -113,9 +113,29 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_Franco {
+            get {
+                object obj = ResourceManager.GetObject("portrait_Franco", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_Maria {
             get {
                 object obj = ResourceManager.GetObject("portrait_Maria", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_Matt {
+            get {
+                object obj = ResourceManager.GetObject("portrait_Matt", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -144,6 +164,15 @@ namespace EstudyanteKaBa.Properties {
         internal static System.IO.UnmanagedMemoryStream sfx_wrong {
             get {
                 return ResourceManager.GetStream("sfx_wrong", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_Matt {
+            get {
+                return ResourceManager.GetStream("voice_Matt", resourceCulture);
             }
         }
     }

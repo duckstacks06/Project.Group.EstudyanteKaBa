@@ -14,7 +14,7 @@ namespace EstudyanteKaBa.Services
     // Sound effects: System.Media.SoundPlayer (WAV only, one effect at a time).
     // Music: NAudio (MP3, loops, plays alongside effects).
     public static class AudioManager
-    {
+    {   
         public static bool Muted { get; private set; }
 
         // ---------------- Sound effects ----------------

@@ -38,5 +38,18 @@ namespace EstudyanteKaBa.Services
             return GetImage(AssetNames.PortraitPrefix + personName)
                 ?? GetImage(AssetNames.PortraitDefault);
         }
+
+        //---------------- Voice ----------------
+
+        // Returns a visitor-specific voice when available.
+        // Falls back to VoiceDefault when no matching voice exists.
+        public static string GetVoice(string personName)
+        {
+            string specificVoice = AssetNames.VoicePrefix + personName;
+
+            return Resources.ResourceManager.GetObject(specificVoice) != null
+                ? specificVoice
+                : AssetNames.VoiceDefault;
+        }
     }
 }

@@ -57,6 +57,9 @@ namespace EstudyanteKaBa
             ShowVisitor(); //
             ShowStats(); //
             ResetInspectionDesk();
+
+            string voiceName = AssetManager.GetVoice(GameManager.CurrentVisitor.Name); //
+            AudioManager.PlaySfx(voiceName); //
         }
 
         private void ShowVisitor() //
@@ -181,6 +184,11 @@ namespace EstudyanteKaBa
         }
 
         private void lblLedgerId_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pnlLedgerStage_Paint(object sender, PaintEventArgs e)
         {
 
         }

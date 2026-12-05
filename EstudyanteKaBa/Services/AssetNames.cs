@@ -19,6 +19,12 @@ namespace EstudyanteKaBa.Services
         public const string PortraitPrefix = "portrait_";
         public const string PortraitDefault = "portrait_default";
 
+        // Voices (Audio, WAV): "voice_" + the visitor's name, e.g. voice_Juan
+        public const string VoicePrefix = "voice_";
+        public const string VoiceDefault = "voice_default";
+        public const string VoiceHeyPaRegister = "voice_HeyPaRegister";
+        public const string voiceMatt = "voice_Matt";
+
         // Sound effects (Audio, WAV)
         public const string SfxClick = "sfx_click";
         public const string SfxCorrect = "sfx_correct";
