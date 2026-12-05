@@ -53,22 +53,29 @@ namespace EstudyanteKaBa
 
         private void StartNewRound() //
         {
-            GameManager.ProgressToNextVisitor(); //
-            ShowVisitor(); //
-            ShowStats(); //
+            GameManager.ProgressToNextVisitor();
+            ShowVisitor();
+            ShowStats();
             ResetInspectionDesk();
+
+            string voiceName = AssetManager.GetVoice(GameManager.CurrentVisitor);
+            AudioManager.PlaySfx(voiceName);
         }
 
-        private void ShowVisitor() //
+        private void ShowVisitor()
         {
-            Person visitor = GameManager.CurrentVisitor; //
-            StudentRecord record = GameManager.CurrentRecord; //
-            StudentIdCard card = visitor.PhysicalCard;   //
+            Person visitor = GameManager.CurrentVisitor;
+            StudentRecord record = GameManager.CurrentRecord;
+            StudentIdCard card = visitor.PhysicalCard;
 
-            picVisitor.Image = AssetManager.GetPortrait(visitor.Name);
-            lblVisitorName.Text = $"Name: {visitor.Name}"; //
-            lblLedgerId.Text = $"System Record:\nID: {record.IdNumber}\nCourse: {record.Major}"; //
-            lblCardId.Text = $"Name: {visitor.Name}\nAge: {visitor.Age}\nStudent ID:\nID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}"; //
+            picVisitor.Image = AssetManager.GetPortrait(visitor);
+
+            lblVisitorName.Text = $"Name: {visitor.Name}";
+            lblLedgerId.Text =
+                $"System Record:\nID: {record.IdNumber}\nCourse: {record.Major}";
+            lblCardId.Text =
+                $"Name: {visitor.Name}\nAge: {visitor.Age}\nStudent ID:\n" +
+                $"ID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}";
         }
 
         private void ShowStats() //
@@ -181,6 +188,11 @@ namespace EstudyanteKaBa
         }
 
         private void lblLedgerId_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pnlLedgerStage_Paint(object sender, PaintEventArgs e)
         {
 
         }
