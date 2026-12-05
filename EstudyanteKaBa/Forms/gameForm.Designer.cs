@@ -209,6 +209,7 @@
             pnlLedgerStage.Name = "pnlLedgerStage";
             pnlLedgerStage.Size = new Size(298, 265);
             pnlLedgerStage.TabIndex = 11;
+            pnlLedgerStage.Paint += pnlLedgerStage_Paint;
             pnlLedgerStage.MouseLeave += pnlLedgerStage_MouseLeave;
             // 
             // pnlCardStage
