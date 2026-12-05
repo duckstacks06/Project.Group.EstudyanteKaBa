@@ -179,6 +179,11 @@ namespace EstudyanteKaBa
         {
 
         }
+
+        private void lblLedgerId_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
