@@ -9,15 +9,13 @@ namespace EstudyanteKaBa.Factories
 {
     public static class AnomalyFactory
     {
-
-        // THE MENU of anomaly types. To add a new one, add ONE line here.
+        // THE MENU of anomaly types.
         private static readonly List<Func<string, int, StudentRecord, Anomaly>> _creators = new()
         {
             CreateIdMismatch,
             CreateWrongMajor,
             CreateExpiredCard,
-            CreateInvalidIdFormat,
-            CreateAgeMismatch,
+            CreateAgeMismatch, // Add new anomaly types here
         };
 
         public static Anomaly CreateRandomAnomaly(string name, int age, StudentRecord record)
@@ -26,15 +24,77 @@ namespace EstudyanteKaBa.Factories
             return create(name, age, record);
         }
 
-        // Each method prints a card with exactly ONE visible flaw.
+        // Each method prints a card with ONE flaw.
 
         private static Anomaly CreateIdMismatch(string name, int age, StudentRecord record)
         {
-            string forgedId = GameData.NewIdNumber();
-            while (forgedId == record.IdNumber)
-                forgedId = GameData.NewIdNumber();
+            string badId;
 
-            var card = new StudentIdCard(forgedId, record.Major, GameData.ValidExpiryYear());
+            if (GameData.Rng.Next(2) == 0)
+            {
+                // Option A: Different ID number altogether
+                badId = GameData.NewIdNumber();
+                while (badId == record.IdNumber)
+                    badId = GameData.NewIdNumber();
+            }
+            else
+            {
+                // Option B: Edited from the real ID (fewer chars, letters instead of digits, or extra digits)
+                List<char> chars = record.IdNumber.ToList();
+                int editMode = GameData.Rng.Next(3);
+
+                switch (editMode)
+                {
+                    case 0:
+                        int removeCount = Math.Min(GameData.Rng.Next(1, 3), Math.Max(0, chars.Count - 1));
+                        for (int i = 0; i < removeCount; i++)
+                        {
+                            chars.RemoveAt(GameData.Rng.Next(chars.Count));
+                        }
+                        break;
+
+                    case 1:
+                        var digitIndices = Enumerable.Range(0, chars.Count)
+                            .Where(i => char.IsDigit(chars[i]))
+                            .OrderBy(_ => GameData.Rng.Next())
+                            .Take(GameData.Rng.Next(1, 3))
+                            .ToList();
+
+                        if (digitIndices.Count > 0)
+                        {
+                            foreach (int pos in digitIndices)
+                            {
+                                chars[pos] = (char)('A' + GameData.Rng.Next(26));
+                            }
+                        }
+                        else if (chars.Count > 0)
+                        {
+                            int pos = GameData.Rng.Next(chars.Count);
+                            chars[pos] = (char)('A' + GameData.Rng.Next(26));
+                        }
+                        break;
+
+                    default:
+                        int addCount = GameData.Rng.Next(1, 3);
+                        for (int i = 0; i < addCount; i++)
+                        {
+                            char extraDigit = (char)('0' + GameData.Rng.Next(10));
+                            chars.Insert(GameData.Rng.Next(chars.Count + 1), extraDigit);
+                        }
+                        break;
+                }
+
+                badId = new string(chars.ToArray());
+
+                if (string.IsNullOrEmpty(badId) || badId == record.IdNumber)
+                {
+                    badId = GameData.NewIdNumber();
+                    while (badId == record.IdNumber)
+                        badId = GameData.NewIdNumber();
+                }
+            }
+
+            var card = new StudentIdCard(badId, record.Major, GameData.ValidExpiryYear());
             return new IdMismatchAnomaly(name, age, card);
         }
 
@@ -52,45 +112,9 @@ namespace EstudyanteKaBa.Factories
             return new ExpiredCardAnomaly(name, age, card);
         }
 
-        private static Anomaly CreateInvalidIdFormat(string name, int age, StudentRecord record)
-        {
-            // The forged ID is built FROM the real one, so it looks almost right but is always different:
-            //   0 = 1-2 digits missing        (shorter ID)
-            //   1 = 1-2 digits become letters (same length, but not all digits)
-            //   2 = 1-2 extra digits added    (longer ID)
-            List<char> chars = record.IdNumber.ToList();
-
-            switch (GameData.Rng.Next(3))
-            {
-                case 0:
-                    for (int i = GameData.Rng.Next(1, 3); i > 0; i--)
-                        chars.RemoveAt(GameData.Rng.Next(chars.Count));
-                    break;
-
-                case 1:
-                    var positions = Enumerable.Range(0, chars.Count)
-                        .OrderBy(_ => GameData.Rng.Next())
-                        .Take(GameData.Rng.Next(1, 3))
-                        .ToList();
-                    foreach (int pos in positions)
-                        chars[pos] = (char)('A' + GameData.Rng.Next(26));
-                    break;
-
-                default:
-                    for (int i = GameData.Rng.Next(1, 3); i > 0; i--)
-                        chars.Insert(GameData.Rng.Next(chars.Count + 1), (char)('0' + GameData.Rng.Next(10)));
-                    break;
-            }
-
-            string badId = new string(chars.ToArray());
-
-            var card = new StudentIdCard(badId, record.Major, GameData.ValidExpiryYear());
-            return new InvalidIdFormatAnomaly(name, age, card);
-        }
-
         private static Anomaly CreateAgeMismatch(string name, int age, StudentRecord record)
         {
-            // The card shows a different age from the registry's. Everything else on the card is correct.
+            // Shown age differs from the registry age. Everything else stays valid.
             int fakeAge;
             do
             {
