@@ -15,7 +15,7 @@ namespace EstudyanteKaBa.Factories
             CreateIdMismatch,
             CreateWrongMajor,
             CreateExpiredCard,
-            CreateAgeMismatch,
+            CreateAgeMismatch, // Add new anomaly types here
         };
 
         public static Anomaly CreateRandomAnomaly(string name, int age, StudentRecord record)
