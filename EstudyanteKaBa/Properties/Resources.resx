@@ -133,8 +133,20 @@
   <data name="portrait_default" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\portrait_default.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="portrait_Franco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\portrait_Franco.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_KennA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\portrait_KennA1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_KennN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\portrait_KennN1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="portrait_Maria" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\portrait_Maria.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_Matt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\portrait_Matt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="sfx_click" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\sfx_click.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
@@ -144,5 +156,8 @@
   </data>
   <data name="sfx_wrong" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\sfx_wrong.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="voice_Matt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Voiceovers\voice_Matt.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
 </root>
