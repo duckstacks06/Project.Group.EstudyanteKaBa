@@ -33,7 +33,7 @@ namespace EstudyanteKaBa.Services
         // Music (Files, MP3)
         public const string MusicMenu = "music_menu";
         public const string MusicGame = "music_game";
-        public const string MusicEnding = "music_ending";
+        public const string MusicEnding = "music_end";
 
         // Interface icons
         public const string IconArrowUp = "icon_arrowup";
