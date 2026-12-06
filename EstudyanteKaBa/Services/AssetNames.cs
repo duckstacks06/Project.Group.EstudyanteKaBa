@@ -22,8 +22,7 @@ namespace EstudyanteKaBa.Services
         // Voices (Audio, WAV): "voice_" + the visitor's name, e.g. voice_Juan
         public const string VoicePrefix = "voice_";
         public const string VoiceDefault = "voice_default";
-        public const string VoiceHeyPaRegister = "voice_HeyPaRegister";
-        public const string voiceMatt = "voice_Matt";
+        public const string VoiceDefaultVariantPrefix = "voice_defaultN";
 
         // Sound effects (Audio, WAV)
         public const string SfxClick = "sfx_click";
@@ -37,5 +36,7 @@ namespace EstudyanteKaBa.Services
 
         // Interface icons
         public const string IconArrowUp = "icon_arrowup";
+        public const string IconArrowLeft = "icon_arrowleft";
+        public const string IconBook = "icon_book";
     }
 }

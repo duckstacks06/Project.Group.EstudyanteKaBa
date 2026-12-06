@@ -43,20 +43,27 @@ namespace EstudyanteKaBa.Services
         public static string GetVoice(Person visitor)
         {
             string classification = visitor is Anomaly ? "A" : "N";
-            string variantPrefix =
+            string specificVoicePrefix =
                 $"{AssetNames.VoicePrefix}{visitor.Name}{classification}";
 
-            string? variantName = GetRandomResourceName(variantPrefix);
+            // Example: voice_MariaN1 or voice_MariaA1
+            string? specificVoice = GetRandomResourceName(specificVoicePrefix);
 
-            if (variantName != null)
-                return variantName;
+            if (specificVoice != null)
+                return specificVoice;
 
-            // Optional compatibility with an unclassified voice such as voice_Maria.
+            // Compatibility with an unclassified voice such as voice_Maria.
             string namedVoice = AssetNames.VoicePrefix + visitor.Name;
 
-            return Resources.ResourceManager.GetObject(namedVoice) != null
-                ? namedVoice
-                : AssetNames.VoiceDefault;
+            if (Resources.ResourceManager.GetObject(namedVoice) != null)
+                return namedVoice;
+
+            // Generic randomized fallback:
+            // voice_defaultN1, voice_defaultN2, etc.
+            string? defaultVariant =
+                GetRandomResourceName(AssetNames.VoiceDefaultVariantPrefix);
+
+            return defaultVariant ?? AssetNames.VoiceDefault;
         }
 
         private static string? GetRandomResourceName(string prefix)

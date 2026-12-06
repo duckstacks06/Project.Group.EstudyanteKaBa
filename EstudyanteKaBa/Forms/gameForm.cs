@@ -40,6 +40,26 @@ namespace EstudyanteKaBa
             btnInspectLedger.FlatAppearance.BorderSize = 0;
             btnInspectLedger.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btnInspectLedger.FlatAppearance.MouseDownBackColor = Color.Transparent;
+
+            Image? arrowLeftImage = AssetManager.GetImage(AssetNames.IconArrowLeft);
+
+            if (arrowLeftImage != null)
+            {
+                gameOver.Image = new Bitmap(arrowLeftImage, new Size(100, 100));
+            }
+
+            Image? bookImage = AssetManager.GetImage(AssetNames.IconBook);
+
+            if (bookImage != null)
+            {
+                btnInspectLedger.Image = new Bitmap(bookImage, new Size(120, 120));
+            }
+
+            gameOver.Text = string.Empty;
+            btnInspectLedger.Text = string.Empty;
+
+            gameOver.ImageAlign = ContentAlignment.MiddleCenter;
+            btnInspectLedger.ImageAlign = ContentAlignment.MiddleCenter;
         }
 
         private void gameForm_Load(object sender, EventArgs e) //
