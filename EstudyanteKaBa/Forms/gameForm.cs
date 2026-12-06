@@ -33,7 +33,7 @@ namespace EstudyanteKaBa
             AudioManager.PlayMusic(AssetNames.MusicGame);
 
             // Set panels to images
-            pnlLedgerStage.BackgroundImage = AssetManager.GetImage(AssetNames.BgMenu);
+            
             pnlLedgerStage.BackgroundImageLayout = ImageLayout.Stretch;
 
             // Set button styles to be flat and transparent

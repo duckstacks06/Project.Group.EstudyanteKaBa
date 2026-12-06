@@ -205,7 +205,7 @@
             pnlLedgerStage.BackColor = SystemColors.Highlight;
             pnlLedgerStage.Controls.Add(lblLedgerId);
             pnlLedgerStage.Controls.Add(lblVisitorName);
-            pnlLedgerStage.Location = new Point(3, 0);
+            pnlLedgerStage.Location = new Point(3, 3);
             pnlLedgerStage.Name = "pnlLedgerStage";
             pnlLedgerStage.Size = new Size(298, 265);
             pnlLedgerStage.TabIndex = 11;
@@ -216,9 +216,9 @@
             // 
             pnlCardStage.BackColor = SystemColors.ActiveCaption;
             pnlCardStage.Controls.Add(lblCardId);
-            pnlCardStage.Location = new Point(638, 3);
+            pnlCardStage.Location = new Point(659, 3);
             pnlCardStage.Name = "pnlCardStage";
-            pnlCardStage.Size = new Size(319, 261);
+            pnlCardStage.Size = new Size(298, 265);
             pnlCardStage.TabIndex = 12;
             pnlCardStage.MouseLeave += pnlCardStage_MouseLeave;
             // 
@@ -227,7 +227,7 @@
             picVisitor.BackColor = Color.Transparent;
             picVisitor.Location = new Point(307, 0);
             picVisitor.Name = "picVisitor";
-            picVisitor.Size = new Size(325, 265);
+            picVisitor.Size = new Size(346, 265);
             picVisitor.SizeMode = PictureBoxSizeMode.Zoom;
             picVisitor.TabIndex = 13;
             picVisitor.TabStop = false;
