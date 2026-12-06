@@ -34,5 +34,8 @@ namespace EstudyanteKaBa.Services
         public const string MusicMenu = "music_menu";
         public const string MusicGame = "music_game";
         public const string MusicEnding = "music_ending";
+
+        // Interface icons
+        public const string IconArrowUp = "icon_arrowup";
     }
 }

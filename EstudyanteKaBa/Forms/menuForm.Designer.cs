@@ -41,10 +41,10 @@
             menuEnroll.FlatAppearance.MouseOverBackColor = Color.Transparent;
             menuEnroll.FlatStyle = FlatStyle.Flat;
             menuEnroll.ForeColor = SystemColors.ActiveCaptionText;
-            menuEnroll.Location = new Point(412, 404);
+            menuEnroll.Location = new Point(382, 346);
             menuEnroll.Name = "menuEnroll";
             menuEnroll.RightToLeft = RightToLeft.No;
-            menuEnroll.Size = new Size(75, 96);
+            menuEnroll.Size = new Size(123, 152);
             menuEnroll.TabIndex = 0;
             menuEnroll.UseVisualStyleBackColor = false;
             menuEnroll.Click += menuEnroll_Click;
