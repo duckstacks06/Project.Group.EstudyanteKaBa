@@ -124,9 +124,10 @@ namespace EstudyanteKaBa
 
             lblVisitorName.Text = $"Name: {visitor.Name}";
             lblLedgerId.Text =
-                $"System Record:\nID: {record.IdNumber}\nCourse: {record.Major}";
+                $"System Record:\nAge: {record.Age}\nID: {record.IdNumber}\nCourse: {record.Major}";
+            lblCardName.Text = $"Name: {visitor.Name}";
             lblCardId.Text =
-                $"Name: {visitor.Name}\nAge: {visitor.Age}\nStudent ID:\n" +
+                $"Student ID:\nAge: {visitor.Age}\n" +
                 $"ID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}";
         }
 
