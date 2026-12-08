@@ -128,15 +128,19 @@
   </data>
   <data name="music_game" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\OST\ost_EstudyanteKaBa.mp3;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>Music Game</comment>
   </data>
   <data name="music_menu" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\OST\ost_StudentYouAre.mp3;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>Music Menu</comment>
   </data>
   <data name="music_end" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\OST\ost_Anomalous.mp3;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>Music End</comment>
   </data>
   <data name="portrait_default" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\portrait_default.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Portrait Default</comment>
   </data>
   <data name="portrait_FrancoN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\Portraits\Franco\portrait_FrancoN1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -152,6 +156,7 @@
   </data>
   <data name="portrait_Maria" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\Portraits\Maria\portrait_MariaN1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Portrait Maria - N1</comment>
   </data>
   <data name="portrait_MattN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\Portraits\Matt\portrait_MattN1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -159,12 +164,15 @@
   </data>
   <data name="sfx_click" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\sfx_click.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>SFX - Click</comment>
   </data>
   <data name="sfx_correct" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\sfx_correct.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>SFX - Correct</comment>
   </data>
   <data name="sfx_wrong" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\sfx_wrong.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>SFX - Wrong</comment>
   </data>
   <data name="voice_MattN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\Portraits\Matt\voice_MattN1.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
@@ -276,8 +284,10 @@
   </data>
   <data name="hover_ledger" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\hover_ledger.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Hover Ledger</comment>
   </data>
   <data name="hover_id" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\hover_id.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Hover ID</comment>
   </data>
 </root>
