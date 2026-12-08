@@ -32,8 +32,6 @@
             lblVisitorName = new Label();
             lblLedgerId = new Label();
             lblCardId = new Label();
-            lblScore = new Label();
-            lblMistakes = new Label();
             btnApprove = new Button();
             btnDeny = new Button();
             btnInspectCard = new Button();
@@ -41,6 +39,8 @@
             pnlLedgerStage = new Panel();
             pnlCardStage = new Panel();
             picVisitor = new PictureBox();
+            lblScore = new Label();
+            lblMistakes = new Label();
             pnlLedgerStage.SuspendLayout();
             pnlCardStage.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picVisitor).BeginInit();
@@ -57,7 +57,7 @@
             gameOver.FlatAppearance.MouseOverBackColor = Color.Transparent;
             gameOver.FlatStyle = FlatStyle.Flat;
             gameOver.ForeColor = SystemColors.ActiveCaptionText;
-            gameOver.Location = new Point(91, 348);
+            gameOver.Location = new Point(91, 315);
             gameOver.Name = "gameOver";
             gameOver.RightToLeft = RightToLeft.No;
             gameOver.Size = new Size(58, 73);
@@ -99,28 +99,6 @@
             lblCardId.TabIndex = 4;
             lblCardId.Text = "lblCardId";
             // 
-            // lblScore
-            // 
-            lblScore.AutoSize = true;
-            lblScore.BackColor = Color.Transparent;
-            lblScore.Font = new Font("Trebuchet MS", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblScore.Location = new Point(679, 280);
-            lblScore.Name = "lblScore";
-            lblScore.Size = new Size(65, 20);
-            lblScore.TabIndex = 5;
-            lblScore.Text = "lblScore";
-            // 
-            // lblMistakes
-            // 
-            lblMistakes.AutoSize = true;
-            lblMistakes.BackColor = Color.Transparent;
-            lblMistakes.Font = new Font("Trebuchet MS", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblMistakes.Location = new Point(678, 310);
-            lblMistakes.Name = "lblMistakes";
-            lblMistakes.Size = new Size(85, 20);
-            lblMistakes.TabIndex = 6;
-            lblMistakes.Text = "lblMistakes";
-            // 
             // btnApprove
             // 
             btnApprove.AccessibleRole = AccessibleRole.None;
@@ -132,10 +110,10 @@
             btnApprove.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btnApprove.FlatStyle = FlatStyle.Flat;
             btnApprove.ForeColor = SystemColors.ActiveCaptionText;
-            btnApprove.Location = new Point(574, 281);
+            btnApprove.Location = new Point(571, 307);
             btnApprove.Name = "btnApprove";
             btnApprove.RightToLeft = RightToLeft.No;
-            btnApprove.Size = new Size(78, 52);
+            btnApprove.Size = new Size(78, 61);
             btnApprove.TabIndex = 7;
             btnApprove.UseVisualStyleBackColor = false;
             btnApprove.Click += btnApprove_Click;
@@ -151,7 +129,7 @@
             btnDeny.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btnDeny.FlatStyle = FlatStyle.Flat;
             btnDeny.ForeColor = SystemColors.ActiveCaptionText;
-            btnDeny.Location = new Point(574, 348);
+            btnDeny.Location = new Point(492, 309);
             btnDeny.Name = "btnDeny";
             btnDeny.RightToLeft = RightToLeft.No;
             btnDeny.Size = new Size(76, 58);
@@ -170,7 +148,7 @@
             btnInspectCard.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btnInspectCard.FlatStyle = FlatStyle.Flat;
             btnInspectCard.ForeColor = SystemColors.ActiveCaptionText;
-            btnInspectCard.Location = new Point(467, 281);
+            btnInspectCard.Location = new Point(347, 318);
             btnInspectCard.Name = "btnInspectCard";
             btnInspectCard.RightToLeft = RightToLeft.No;
             btnInspectCard.Size = new Size(101, 64);
@@ -190,7 +168,7 @@
             btnInspectLedger.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btnInspectLedger.FlatStyle = FlatStyle.Flat;
             btnInspectLedger.ForeColor = SystemColors.ActiveCaptionText;
-            btnInspectLedger.Location = new Point(206, 285);
+            btnInspectLedger.Location = new Point(206, 291);
             btnInspectLedger.Name = "btnInspectLedger";
             btnInspectLedger.RightToLeft = RightToLeft.No;
             btnInspectLedger.Size = new Size(118, 89);
@@ -205,7 +183,7 @@
             pnlLedgerStage.BackColor = SystemColors.Highlight;
             pnlLedgerStage.Controls.Add(lblLedgerId);
             pnlLedgerStage.Controls.Add(lblVisitorName);
-            pnlLedgerStage.Location = new Point(3, 3);
+            pnlLedgerStage.Location = new Point(11, 36);
             pnlLedgerStage.Name = "pnlLedgerStage";
             pnlLedgerStage.Size = new Size(298, 265);
             pnlLedgerStage.TabIndex = 11;
@@ -216,7 +194,7 @@
             // 
             pnlCardStage.BackColor = SystemColors.ActiveCaption;
             pnlCardStage.Controls.Add(lblCardId);
-            pnlCardStage.Location = new Point(659, 3);
+            pnlCardStage.Location = new Point(659, 35);
             pnlCardStage.Name = "pnlCardStage";
             pnlCardStage.Size = new Size(298, 265);
             pnlCardStage.TabIndex = 12;
@@ -225,13 +203,35 @@
             // picVisitor
             // 
             picVisitor.BackColor = Color.Transparent;
-            picVisitor.Location = new Point(307, 0);
+            picVisitor.Location = new Point(330, 35);
             picVisitor.Name = "picVisitor";
-            picVisitor.Size = new Size(346, 265);
+            picVisitor.Size = new Size(309, 265);
             picVisitor.SizeMode = PictureBoxSizeMode.Zoom;
             picVisitor.TabIndex = 13;
             picVisitor.TabStop = false;
             picVisitor.Click += picVisitor_Click;
+            // 
+            // lblScore
+            // 
+            lblScore.AutoSize = true;
+            lblScore.BackColor = Color.Transparent;
+            lblScore.Font = new Font("Trebuchet MS", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblScore.Location = new Point(688, 315);
+            lblScore.Name = "lblScore";
+            lblScore.Size = new Size(65, 20);
+            lblScore.TabIndex = 5;
+            lblScore.Text = "lblScore";
+            // 
+            // lblMistakes
+            // 
+            lblMistakes.AutoSize = true;
+            lblMistakes.BackColor = Color.Transparent;
+            lblMistakes.Font = new Font("Trebuchet MS", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblMistakes.Location = new Point(687, 345);
+            lblMistakes.Name = "lblMistakes";
+            lblMistakes.Size = new Size(85, 20);
+            lblMistakes.TabIndex = 6;
+            lblMistakes.Text = "lblMistakes";
             // 
             // gameForm
             // 
@@ -265,8 +265,6 @@
         private Label lblVisitorName;
         private Label lblLedgerId;
         private Label lblCardId;
-        private Label lblScore;
-        private Label lblMistakes;
         public Button btnApprove;
         public Button btnDeny;
         public Button btnInspectCard;
@@ -274,5 +272,7 @@
         private Panel pnlLedgerStage;
         private Panel pnlCardStage;
         private PictureBox picVisitor;
+        private Label lblScore;
+        private Label lblMistakes;
     }
 }
