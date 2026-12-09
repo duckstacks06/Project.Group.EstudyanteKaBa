@@ -138,10 +138,6 @@
     <value>..\Assets\OST\ost_Anomalous.mp3;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     <comment>Music End</comment>
   </data>
-  <data name="portrait_default" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Assets\portrait_default.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-    <comment>Portrait Default</comment>
-  </data>
   <data name="portrait_FrancoN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\Portraits\Franco\portrait_FrancoN1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
     <comment>Portrait Franco - N1</comment>
@@ -289,5 +285,45 @@
   <data name="hover_id" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\hover_id.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
     <comment>Hover ID</comment>
+  </data>
+  <data name="portrait_GabrielleA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Gabrielle\portrait_GabrielleA1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Portrait Gabrielle - A1</comment>
+  </data>
+  <data name="portrait_GabrielleN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Gabrielle\portrait_GabrielleN1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Portrait Gabrielle - N1</comment>
+  </data>
+  <data name="voice_GabrielleA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Gabrielle\voice_GabrielleA1.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>Voice Gabrielle - A1</comment>
+  </data>
+  <data name="voice_GabrielleN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Gabrielle\voice_GabrielleN1.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>Voice Gabrielle - N1</comment>
+  </data>
+  <data name="portrait_AnsherineA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\portrait_AnsherineA1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Portrait Ansherine - A1</comment>
+  </data>
+  <data name="portrait_AnsherineN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\portrait_AnsherineN1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Portrait Ansherine - N1</comment>
+  </data>
+  <data name="portrait_default" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\portrait_default.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Portrait Default</comment>
+  </data>
+  <data name="voice_AnsherineA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\voice_AnsherineA1.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>Voice Ansherine - A1</comment>
+  </data>
+  <data name="voice_AnsherineA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\voice_AnsherineA2.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>Voice Ansherine - A2</comment>
+  </data>
+  <data name="voice_AnsherineN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\voice_AnsherineN1.wav;System.IO.MemoryStream, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <comment>Voice Ansherine - N1</comment>
   </data>
 </root>
