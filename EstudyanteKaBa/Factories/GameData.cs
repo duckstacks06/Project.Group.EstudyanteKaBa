@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -9,7 +10,7 @@ namespace EstudyanteKaBa.Factories
     // Shared data and helpers for all factories. Change the name pools HERE only.
     public static class GameData
     {
-        public static readonly string[] Names = { "Maria", "Matt", "Franco", "Kenn", "Jorel" };
+        public static readonly string[] Names = { "Gabrielle", "Matt", "Franco", "Kenn", "Jorel", "Maria", "Ansherine" };
         public static readonly string[] Majors = { "BSCS", "BSIT", "BSA", "BSEE" };
 
         public static readonly Random Rng = new();
