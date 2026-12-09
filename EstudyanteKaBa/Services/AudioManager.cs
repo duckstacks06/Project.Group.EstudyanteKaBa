@@ -46,7 +46,7 @@ namespace EstudyanteKaBa.Services
 
         // ---------------- Music ----------------
         private const float MusicVolume = 0.5f;
-        private static WaveOutEvent? _musicOutput;
+        private static WaveOut? _musicOutput;
         private static LoopStream? _musicStream;
         private static string? _currentMusic;
 
@@ -63,7 +63,7 @@ namespace EstudyanteKaBa.Services
             {
                 var reader = new Mp3FileReader(stream);
                 _musicStream = new LoopStream(reader);
-                _musicOutput = new WaveOutEvent { Volume = Muted ? 0f : MusicVolume };
+                _musicOutput = new WaveOut { Volume = Muted ? 0f : MusicVolume };
                 _musicOutput.Init(_musicStream);
                 _musicOutput.Play();
                 _currentMusic = name;

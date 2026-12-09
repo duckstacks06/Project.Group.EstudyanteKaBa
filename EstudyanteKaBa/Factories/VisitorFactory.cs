@@ -12,7 +12,7 @@ namespace EstudyanteKaBa.Factories
     {
         public static (Person Visitor, StudentRecord Record) CreateRandomVisitor(int anomalyChancePercent = 30)
         {
-            string name = GameData.Pick(GameData.Names);
+            string name = GameData.PickNextName();
             int age = GameData.Rng.Next(18, 25);
             string major = GameData.Pick(GameData.Majors);
 
