@@ -38,7 +38,7 @@
             endingReturn.Cursor = Cursors.Hand;
             endingReturn.FlatStyle = FlatStyle.Popup;
             endingReturn.ForeColor = SystemColors.ButtonHighlight;
-            endingReturn.Location = new Point(457, 241);
+            endingReturn.Location = new Point(389, 322);
             endingReturn.Name = "endingReturn";
             endingReturn.RightToLeft = RightToLeft.No;
             endingReturn.Size = new Size(46, 58);
