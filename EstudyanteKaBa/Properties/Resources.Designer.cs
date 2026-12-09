@@ -262,6 +262,26 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_ChristianA1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_ChristianA1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_ChristianN1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_ChristianN1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_default {
             get {
                 object obj = ResourceManager.GetObject("portrait_default", resourceCulture);
@@ -315,6 +335,26 @@ namespace EstudyanteKaBa.Properties {
         internal static System.Drawing.Bitmap portrait_GabrielleN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_GabrielleN1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_JasferA1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_JasferA1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_JasferN1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_JasferN1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
