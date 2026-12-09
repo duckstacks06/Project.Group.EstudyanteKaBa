@@ -242,6 +242,26 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_CeaA1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_CeaA1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_CeaN1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_CeaN1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_default {
             get {
                 object obj = ResourceManager.GetObject("portrait_default", resourceCulture);
@@ -252,9 +272,29 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_FrancoA1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_FrancoA1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_FrancoN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_FrancoN1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_FrancoN2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_FrancoN2", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -322,6 +362,16 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_KennA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_KennA2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_KennN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_KennN1", resourceCulture);
@@ -332,9 +382,19 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap portrait_Maria {
+        internal static System.Drawing.Bitmap portrait_MariaN1 {
             get {
-                object obj = ResourceManager.GetObject("portrait_Maria", resourceCulture);
+                object obj = ResourceManager.GetObject("portrait_MariaN1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_MattA1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_MattA1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -406,6 +466,96 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
         /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_CeaA1 {
+            get {
+                return ResourceManager.GetStream("voice_CeaA1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_CeaA2 {
+            get {
+                return ResourceManager.GetStream("voice_CeaA2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_CeaA3 {
+            get {
+                return ResourceManager.GetStream("voice_CeaA3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_CeaN1 {
+            get {
+                return ResourceManager.GetStream("voice_CeaN1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_CeaN2 {
+            get {
+                return ResourceManager.GetStream("voice_CeaN2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_CeaN3 {
+            get {
+                return ResourceManager.GetStream("voice_CeaN3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_ChristianA1 {
+            get {
+                return ResourceManager.GetStream("voice_ChristianA1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_ChristianN1 {
+            get {
+                return ResourceManager.GetStream("voice_ChristianN1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_ChristianN2 {
+            get {
+                return ResourceManager.GetStream("voice_ChristianN2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_ChristianN3 {
+            get {
+                return ResourceManager.GetStream("voice_ChristianN3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
         internal static System.IO.UnmanagedMemoryStream voice_defaultN1 {
             get {
                 return ResourceManager.GetStream("voice_defaultN1", resourceCulture);
@@ -424,6 +574,60 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
         /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_FrancoA1 {
+            get {
+                return ResourceManager.GetStream("voice_FrancoA1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_FrancoA2 {
+            get {
+                return ResourceManager.GetStream("voice_FrancoA2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_FrancoA3 {
+            get {
+                return ResourceManager.GetStream("voice_FrancoA3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_FrancoN1 {
+            get {
+                return ResourceManager.GetStream("voice_FrancoN1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_FrancoN2 {
+            get {
+                return ResourceManager.GetStream("voice_FrancoN2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_FrancoN3 {
+            get {
+                return ResourceManager.GetStream("voice_FrancoN3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
         internal static System.IO.UnmanagedMemoryStream voice_GabrielleA1 {
             get {
                 return ResourceManager.GetStream("voice_GabrielleA1", resourceCulture);
@@ -436,6 +640,42 @@ namespace EstudyanteKaBa.Properties {
         internal static System.IO.UnmanagedMemoryStream voice_GabrielleN1 {
             get {
                 return ResourceManager.GetStream("voice_GabrielleN1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_JasferA1 {
+            get {
+                return ResourceManager.GetStream("voice_JasferA1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_JasferA2 {
+            get {
+                return ResourceManager.GetStream("voice_JasferA2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_JasferA3 {
+            get {
+                return ResourceManager.GetStream("voice_JasferA3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.IO.UnmanagedMemoryStream similar to System.IO.MemoryStream.
+        /// </summary>
+        internal static System.IO.UnmanagedMemoryStream voice_JasferN1 {
+            get {
+                return ResourceManager.GetStream("voice_JasferN1", resourceCulture);
             }
         }
         
