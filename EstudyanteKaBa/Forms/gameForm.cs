@@ -33,13 +33,65 @@ namespace EstudyanteKaBa
             AudioManager.PlayMusic(AssetNames.MusicGame);
 
             // Set panels to images
-            pnlLedgerStage.BackgroundImage = AssetManager.GetImage(AssetNames.BgMenu);
+            pnlLedgerStage.BackgroundImage = AssetManager.GetImage(AssetNames.HoverLedger);
             pnlLedgerStage.BackgroundImageLayout = ImageLayout.Stretch;
+            pnlCardStage.BackgroundImage = AssetManager.GetImage(AssetNames.HoverID);
+            pnlCardStage.BackgroundImageLayout = ImageLayout.Stretch;
+
 
             // Set button styles to be flat and transparent
             btnInspectLedger.FlatAppearance.BorderSize = 0;
             btnInspectLedger.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btnInspectLedger.FlatAppearance.MouseDownBackColor = Color.Transparent;
+
+            Image? arrowLeftImage = AssetManager.GetImage(AssetNames.IconArrowLeft);
+            // Icon Left (Game Over)
+            if (arrowLeftImage != null)
+            {
+                gameOver.Image = new Bitmap(arrowLeftImage, new Size(100, 100));
+            }
+
+            Image? bookImage = AssetManager.GetImage(AssetNames.IconBook);
+            // Icon Book
+            if (bookImage != null)
+            {
+                btnInspectLedger.Image = new Bitmap(bookImage, new Size(120, 120));
+            }
+            // Icon Check
+            Image? checkImage = AssetManager.GetImage(AssetNames.IconCheck);
+
+            if (checkImage != null)
+            {
+                btnApprove.Image = new Bitmap(checkImage, new Size(100, 100));
+            }
+
+            btnApprove.AutoSize = false;
+            btnApprove.Size = new Size(100, 100);
+            btnApprove.Text = string.Empty;
+            btnApprove.ImageAlign = ContentAlignment.MiddleCenter;
+            btnApprove.FlatStyle = FlatStyle.Flat;
+            btnApprove.FlatAppearance.BorderSize = 0;
+            btnApprove.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            btnApprove.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            btnApprove.BackColor = Color.Transparent;
+
+
+            // Icon Wrong
+            Image? wrongImage = AssetManager.GetImage(AssetNames.IconWrong);
+
+            if (wrongImage != null)
+            {
+                btnDeny.Image = new Bitmap(wrongImage, new Size(100, 100));
+            }
+
+            // Icon ID
+            Image? idImage = AssetManager.GetImage(AssetNames.Icon_ID);
+
+            if (idImage != null)
+            {
+                btnInspectCard.Image = new Bitmap(idImage, new Size(60, 60));
+            }
+            
         }
 
         private void gameForm_Load(object sender, EventArgs e) //
@@ -53,22 +105,30 @@ namespace EstudyanteKaBa
 
         private void StartNewRound() //
         {
-            GameManager.ProgressToNextVisitor(); //
-            ShowVisitor(); //
-            ShowStats(); //
+            GameManager.ProgressToNextVisitor();
+            ShowVisitor();
+            ShowStats();
             ResetInspectionDesk();
+
+            string voiceName = AssetManager.GetVoice(GameManager.CurrentVisitor);
+            AudioManager.PlaySfx(voiceName);
         }
 
-        private void ShowVisitor() //
+        private void ShowVisitor()
         {
-            Person visitor = GameManager.CurrentVisitor; //
-            StudentRecord record = GameManager.CurrentRecord; //
-            StudentIdCard card = visitor.PhysicalCard;   //
+            Person visitor = GameManager.CurrentVisitor;
+            StudentRecord record = GameManager.CurrentRecord;
+            StudentIdCard card = visitor.PhysicalCard;
 
-            picVisitor.Image = AssetManager.GetPortrait(visitor.Name);
-            lblVisitorName.Text = $"Name: {visitor.Name}"; //
-            lblLedgerId.Text = $"System Record:\nID: {record.IdNumber}\nCourse: {record.Major}"; //
-            lblCardId.Text = $"Name: {visitor.Name}\nAge: {visitor.Age}\nStudent ID:\nID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}"; //
+            picVisitor.Image = AssetManager.GetPortrait(visitor);
+
+            lblVisitorName.Text = $"Name: {visitor.Name}";
+            lblLedgerId.Text =
+                $"System Record:\nAge: {record.Age}\nID: {record.IdNumber}\nCourse: {record.Major}";
+            lblCardName.Text = $"Name: {visitor.Name}";
+            lblCardId.Text =
+                $"Student ID:\nAge: {visitor.Age}\n" +
+                $"ID: {card.IdNumber}\nCourse: {card.Major}\nExpiry: {card.ExpiryYear}";
         }
 
         private void ShowStats() //
@@ -176,6 +236,21 @@ namespace EstudyanteKaBa
         }
 
         private void btnInspectLedger_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblLedgerId_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pnlLedgerStage_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
         {
 
         }

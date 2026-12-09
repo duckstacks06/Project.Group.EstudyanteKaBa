@@ -1,30 +1,39 @@
 ﻿using EstudyanteKaBa.Services;
-using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
-using static System.Windows.Forms.DataFormats;
 
 namespace EstudyanteKaBa.Forms
 {
     public partial class endingForm : UserControl
     {
-        private masterForm _mainForm;
+        private readonly masterForm _mainForm;
 
         public endingForm(masterForm mainForm)
         {
             InitializeComponent();
             _mainForm = mainForm;
-        }
 
-        private void endingForm_Load(object sender, EventArgs e)
-        {
+            BackgroundImage = AssetManager.GetImage(AssetNames.BgEnding);
+            BackgroundImageLayout = ImageLayout.Stretch;
+            AudioManager.PlayMusic(AssetNames.MusicEnding);
 
+            // End arrow icon (For endingReturn button)
+            endingReturn.AutoSize = false;
+            endingReturn.Size = new Size(200, 200);
+
+            Image? arrowImage = AssetManager.GetImage(AssetNames.IconArrowDown);
+
+            if (arrowImage != null)
+            {
+                endingReturn.Image = new Bitmap(arrowImage, new Size(160, 160));
+            }
+
+            endingReturn.Text = string.Empty;
+            endingReturn.ImageAlign = ContentAlignment.MiddleCenter;
+            endingReturn.FlatStyle = FlatStyle.Flat;
+            endingReturn.FlatAppearance.BorderSize = 0;
+            endingReturn.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            endingReturn.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            endingReturn.BackColor = Color.Transparent;
         }
 
         private void endingReturn_Click(object sender, EventArgs e)

@@ -34,16 +34,19 @@
             // menuEnroll
             // 
             menuEnroll.AccessibleRole = AccessibleRole.None;
-            menuEnroll.Cursor = Cursors.Hand;
-            menuEnroll.FlatStyle = FlatStyle.Popup;
+            menuEnroll.BackColor = Color.Transparent;
+            menuEnroll.Cursor = Cursors.UpArrow;
+            menuEnroll.FlatAppearance.BorderSize = 0;
+            menuEnroll.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            menuEnroll.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            menuEnroll.FlatStyle = FlatStyle.Flat;
             menuEnroll.ForeColor = SystemColors.ActiveCaptionText;
-            menuEnroll.Location = new Point(431, 324);
+            menuEnroll.Location = new Point(382, 346);
             menuEnroll.Name = "menuEnroll";
             menuEnroll.RightToLeft = RightToLeft.No;
-            menuEnroll.Size = new Size(46, 58);
+            menuEnroll.Size = new Size(123, 152);
             menuEnroll.TabIndex = 0;
-            menuEnroll.Text = "^";
-            menuEnroll.UseVisualStyleBackColor = true;
+            menuEnroll.UseVisualStyleBackColor = false;
             menuEnroll.Click += menuEnroll_Click;
             // 
             // menuForm

@@ -22,6 +22,24 @@ namespace EstudyanteKaBa.Forms
 
             BackgroundImage = AssetManager.GetImage(AssetNames.BgMenu);
             BackgroundImageLayout = ImageLayout.Stretch;
+            // Menu arrow icon (For menuEnroll button)
+            menuEnroll.AutoSize = false;
+            menuEnroll.Size = new Size(200, 200);
+
+            Image? arrowImage = AssetManager.GetImage(AssetNames.IconArrowUp);
+
+            if (arrowImage != null)
+            {
+                menuEnroll.Image = new Bitmap(arrowImage, new Size(160, 160));
+            }
+
+            menuEnroll.Text = string.Empty;
+            menuEnroll.ImageAlign = ContentAlignment.MiddleCenter;
+            menuEnroll.FlatStyle = FlatStyle.Flat;
+            menuEnroll.FlatAppearance.BorderSize = 0;
+            menuEnroll.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            menuEnroll.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            menuEnroll.BackColor = Color.Transparent;
         }
 
         private void menuForm_Load(object sender, EventArgs e)

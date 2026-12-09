@@ -58,7 +58,8 @@ namespace EstudyanteKaBa.Services
             StudentIdCard card = person.PhysicalCard;
             return card.IdNumber == record.IdNumber
                 && card.Major == record.Major
-                && card.ExpiryYear >= DateTime.Now.Year;
+                && card.ExpiryYear >= DateTime.Now.Year
+                && person.Age == record.Age;
         }
     }
 }
