@@ -232,6 +232,46 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_AnsherineA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_AnsherineA2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_AnsherineA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_AnsherineA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_AnsherineA4 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_AnsherineA4", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_AnsherineA5 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_AnsherineA5", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_AnsherineN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_AnsherineN1", resourceCulture);
@@ -252,6 +292,36 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_CeaA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_CeaA2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_CeaA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_CeaA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_CeaA4 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_CeaA4", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_CeaN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_CeaN1", resourceCulture);
@@ -265,6 +335,36 @@ namespace EstudyanteKaBa.Properties {
         internal static System.Drawing.Bitmap portrait_ChristianA1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_ChristianA1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_ChristianA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_ChristianA2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_ChristianA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_ChristianA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_ChristianA4 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_ChristianA4", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -302,6 +402,46 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_FrancoA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_FrancoA2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_FrancoA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_FrancoA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_FrancoA4 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_FrancoA4", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_FrancoA5 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_FrancoA5", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_FrancoN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_FrancoN1", resourceCulture);
@@ -332,6 +472,26 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_GabrielleA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_GabrielleA2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_GabrielleA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_GabrielleA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_GabrielleN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_GabrielleN1", resourceCulture);
@@ -352,6 +512,26 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_JasferA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_JasferA2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_JasferA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_JasferA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_JasferN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_JasferN1", resourceCulture);
@@ -362,9 +542,29 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_JoreA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_JoreA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_JorelA1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_JorelA1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_JorelA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_JorelA2", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -412,9 +612,29 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_KennA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_KennA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_KennN1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_KennN1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_MariaA1 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_MariaA1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -432,9 +652,59 @@ namespace EstudyanteKaBa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap portrait_MariaN2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_MariaN2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_MariaN3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_MariaN3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap portrait_MattA1 {
             get {
                 object obj = ResourceManager.GetObject("portrait_MattA1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_MattA2 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_MattA2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_MattA3 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_MattA3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap portrait_MattA4 {
+            get {
+                object obj = ResourceManager.GetObject("portrait_MattA4", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
