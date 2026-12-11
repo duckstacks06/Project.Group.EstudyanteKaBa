@@ -3,6 +3,7 @@ using EstudyanteKaBa.Properties;
 using System.Collections;
 using System.Globalization;
 using System.Resources;
+using System.Reflection;
 
 namespace EstudyanteKaBa.Services
 {
@@ -66,28 +67,22 @@ namespace EstudyanteKaBa.Services
             return defaultVariant ?? AssetNames.VoiceDefault;
         }
 
+        private static readonly Lazy<string[]> _allNames = new(() =>
+    typeof(Resources)
+        .GetProperties(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic)
+        .Select(p => p.Name)
+        .Where(n => n != "ResourceManager" && n != "Culture")
+        .ToArray());
+
         private static string? GetRandomResourceName(string prefix)
         {
-            ResourceSet? resourceSet =
-                Resources.ResourceManager.GetResourceSet(
-                    CultureInfo.InvariantCulture,
-                    true,
-                    true);
+            string[] matches = _allNames.Value
+                .Where(n => n.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
+                .ToArray();
 
-            if (resourceSet == null)
-                return null;
-
-            List<string> matches = resourceSet
-                .Cast<DictionaryEntry>()
-                .Select(entry => entry.Key?.ToString())
-                .Where(name => name != null &&
-                    name.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
-                .Cast<string>()
-                .ToList();
-
-            return matches.Count == 0
+            return matches.Length == 0
                 ? null
-                : matches[Random.Shared.Next(matches.Count)];
+                : matches[Random.Shared.Next(matches.Length)];
         }
     }
 }
