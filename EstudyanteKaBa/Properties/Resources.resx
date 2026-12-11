@@ -142,10 +142,6 @@
     <value>..\Assets\Portraits\Franco\portrait_FrancoN1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
     <comment>Portrait Franco - N1</comment>
   </data>
-  <data name="portrait_KennA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Assets\Portraits\Kenn\portrait_KennA1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-    <comment>Portrait Kenn - A1</comment>
-  </data>
   <data name="portrait_KennN1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\Portraits\Kenn\portrait_KennN1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
     <comment>Portrait Kenn - N1</comment>
@@ -445,5 +441,89 @@
   <data name="portrait_ChristianA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Assets\Portraits\Christian\portrait_ChristianA1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
     <comment>Portrait Christian - A1</comment>
+  </data>
+  <data name="portrait_MattA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Matt\portrait_MattA2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_AnsherineA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\portrait_AnsherineA2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_AnsherineA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\portrait_AnsherineA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_AnsherineA4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\portrait_AnsherineA4.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_AnsherineA5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Ansherine\portrait_AnsherineA5.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_CeaA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Cea\portrait_CeaA2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_CeaA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Cea\portrait_CeaA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_CeaA4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Cea\portrait_CeaA4.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_ChristianA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Christian\portrait_ChristianA2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_ChristianA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Christian\portrait_ChristianA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_ChristianA4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Christian\portrait_ChristianA4.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_FrancoA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Franco\portrait_FrancoA2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_FrancoA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Franco\portrait_FrancoA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_FrancoA4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Franco\portrait_FrancoA4.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_FrancoA5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Franco\portrait_FrancoA5.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_GabrielleA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Gabrielle\portrait_GabrielleA2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_GabrielleA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Gabrielle\portrait_GabrielleA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_JasferA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Jasfer\portrait_JasferA2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_JasferA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Jasfer\portrait_JasferA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_JorelA2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Jorel\portrait_JorelA2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_JoreA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Jorel\portrait_JoreA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_KennA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Kenn\portrait_KennA1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_KennA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Kenn\portrait_KennA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_MariaN2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Maria\portrait_MariaN2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_MariaN3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Maria\portrait_MariaN3.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_MariaA1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Maria\portrait_MariaA1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_MattA3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Matt\portrait_MattA3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="portrait_MattA4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Assets\Portraits\Matt\portrait_MattA4.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>
